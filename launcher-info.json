@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.4",
-    "publishedAt":  "2026-12-07T15:15:03.3542457+00:00",
-    "size":  61923431,
-    "sha256":  "313aa040f234068a11652ec9c80812dde0bfc6e92a6b04cb06f72b5043519a83",
-    "notes":  "강제 업데이트 지원",
-    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.4/GameWorkshop.exe"
+    "version":  "0.4.0",
+    "publishedAt":  "2026-12-07T15:34:00.7531827+00:00",
+    "size":  61935618,
+    "sha256":  "18737ec7ff2ceb2cfac7c25063994417b109f93e6e885819e4cbb58c60ef73b3",
+    "notes":  "참여 코드(지인 전용 배포)",
+    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.4.0/GameWorkshop.exe"
 }
