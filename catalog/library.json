@@ -2,8 +2,8 @@
   "games": [
     {
       "id": "dusk",
-      "title": "\uD574 \uC9C0\uAE30 \uC804",
-      "summary": "\uD3D0\uD5C8\uAC00 \uB41C \uB9C8\uC744\uACFC \uC2DC\uC7A5\uC5D0\uC11C \uBB3C\uC790\uB97C \uCC3E\uACE0, \uC880\uBE44\uB97C \uD53C\uD574 \uC815\uBE44\uC18C \uC9C0\uD558 \uC178\uD130\uB85C \uB3CC\uC544\uC624\uB294 \uC0DD\uC874 \uAC8C\uC784.",
+      "title": "해 지기 전",
+      "summary": "폐허가 된 마을과 시장에서 물자를 찾고, 좀비를 피해 정비소 지하 셸터로 돌아오는 생존 게임.",
       "accent": "#E0844A",
       "engine": "unreal",
       "hasHero": true,
@@ -19,47 +19,67 @@
         {
           "version": "1.1.0",
           "publishedAt": "2026-12-07T10:22:48.3707837+00:00",
-          "notes": "\uC178\uD130\uC5D0\uC11C \uC26C\uBA74 \uC74C\uC2DD\u00B7\uBB3C\u00B7\uD734\uC2DD\u00B7\uCCB4\uB825\uC774 \uCC28\uC624\uB974\uACE0, \uB2E4 \uD68C\uBCF5\uD558\uB294 \uB3D9\uC548 \uC2DC\uAC04\uC774 \uD750\uB985\uB2C8\uB2E4(\uC644\uC804 \uD68C\uBCF5\uC5D0 \uC57D 8\uC2DC\uAC04).\n\uC178\uD130 \uCE68\uC0C1\uC740 \uC544\uBB34 \uB54C\uB098 \uC4F8 \uC218 \uC788\uACE0, \uD68C\uBCF5 \uC911\uC5D0 \uB3C4\uCC29 \uC2DC\uAC04\uC774 \uB41C \uB4DC\uB860 \uBCF4\uAE09\uB3C4 \uBC1B\uC2B5\uB2C8\uB2E4.\n\uB9C8\uC744 \uACF3\uACF3(\uCC3D\uACE0\u00B7\uC8FC\uD0DD\u00B7\uB18D\uC7A5\u00B7\uD654\uBB3C \uB9C8\uB2F9)\uC5D0 \uC8FC\uC6B8 \uBB3C\uAC74\uACFC \uCC28\uAC00 \uB298\uC5C8\uACE0, \uC0C1\uC790\uC640 \uBC15\uC2A4\uC5D0 \uB4E0 \uBB3C\uC790\uAC00 \uB109\uB109\uD574\uC84C\uC2B5\uB2C8\uB2E4.\n\uC774\uBBF8 \uAC00\uC9C4 \uC5F4\uC1E0\uB294 \uB2E4\uC2DC \uB098\uC624\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4. \uC7A0\uAE34 \uBB38\uC5D0\uC11C\uB294 \uD544\uC694\uD55C \uC5F4\uC1E0 \uC774\uB984\uC744 \uC54C\uB824 \uC90D\uB2C8\uB2E4.\n\uD544\uB4DC\uC5D0\uC11C \uAC8C\uC784\uC744 \uB044\uBA74 \uC4F0\uB7EC\uC9C4 \uAC83\uC73C\uB85C \uCC98\uB9AC\uB429\uB2C8\uB2E4. \uAE08\uACE0\uC640 \uC228\uC740 \uBCF4\uAD00\uD568\uC740 \uD55C \uBC88 \uB4A4\uC9C0\uBA74 \uACC4\uC18D \uB4A4\uC9C4 \uC0C1\uD0DC\uB85C \uB0A8\uC2B5\uB2C8\uB2E4.\n\uC77C\uC2DC\uC815\uC9C0 \uD654\uBA74\uC5D0\uC11C \uB9C8\uC6B0\uC2A4\uAC00 \uBCF4\uC774\uACE0, \uC885\uB8CC\uD560 \uB54C \uD55C \uBC88 \uB354 \uD655\uC778\uD569\uB2C8\uB2E4.\n\uC2DD\uB7C9\u00B7\uC758\uC57D\uD488 \uBCF4\uAE09 \uAC00\uACA9\uC744 \uB0AE\uCD94\uACE0 \uBB3C\uAC74 \uC124\uBA85\uC744 \uB2E4\uB4EC\uC5C8\uC2B5\uB2C8\uB2E4.\n\uD504\uB808\uC784\uC774 \uB354 \uACE0\uB974\uAC8C \uB098\uC635\uB2C8\uB2E4. 1\uBD84\uB9C8\uB2E4 \uC7A0\uAE50 \uBA48\uCE6B\uD558\uB358 \uD604\uC0C1\uC744 \uC904\uC600\uACE0, \uC218\uC9C1 \uB3D9\uAE30\uD654\uB97C \uCF30\uC2B5\uB2C8\uB2E4."
+          "notes": "셸터에서 쉬면 음식·물·휴식·체력이 차오르고, 다 회복하는 동안 시간이 흐릅니다(완전 회복에 약 8시간).\n셸터 침상은 아무 때나 쓸 수 있고, 회복 중에 도착 시간이 된 드론 보급도 받습니다.\n마을 곳곳(창고·주택·농장·화물 마당)에 주울 물건과 차가 늘었고, 상자와 박스에 든 물자가 넉넉해졌습니다.\n이미 가진 열쇠는 다시 나오지 않습니다. 잠긴 문에서는 필요한 열쇠 이름을 알려 줍니다.\n필드에서 게임을 끄면 쓰러진 것으로 처리됩니다. 금고와 숨은 보관함은 한 번 뒤지면 계속 뒤진 상태로 남습니다.\n일시정지 화면에서 마우스가 보이고, 종료할 때 한 번 더 확인합니다.\n식량·의약품 보급 가격을 낮추고 물건 설명을 다듬었습니다.\n프레임이 더 고르게 나옵니다. 1분마다 잠깐 멈칫하던 현상을 줄였고, 수직 동기화를 켰습니다."
         },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-07T06:01:04.25782+00:00",
-          "notes": "\uD574 \uC9C0\uAE30 \uC804 Unreal Windows 64\uBE44\uD2B8 \uCCAB \uACF5\uAC1C \uBE4C\uB4DC.\r\n\uC815\uBE44\uC18C \uC9C0\uD558 \uC178\uD130\uC5D0\uC11C \uB9C8\uC744\uB85C \uCD9C\uC815\uD558\uACE0 \uD558\uC218\uAD6C\uB97C \uD574\uAE08\uD574 \uC2DC\uC7A5\uC744 \uD0D0\uD5D8\uD558\uC138\uC694.\r\n\uC178\uD130\uC5D0\uC11C \uC2DC\uC7A5\uAE4C\uC9C0 \uC655\uBCF5 \uACBD\uB85C\uC640 \uB9C8\uC744 \uCD9C\uAD6C\uB97C \uD655\uC778\uD588\uC2B5\uB2C8\uB2E4."
+          "notes": "해 지기 전 Unreal Windows 64비트 첫 공개 빌드.\r\n정비소 지하 셸터에서 마을로 출정하고 하수구를 해금해 시장을 탐험하세요.\r\n셸터에서 시장까지 왕복 경로와 마을 출구를 확인했습니다."
         }
       ]
     },
     {
       "id": "a-hero-rolls-in",
-      "title": "\uAD74\uB7EC\uB4E4\uC5B4\uC628 \uC6A9\uC0AC",
-      "summary": "\uC8FC\uC0AC\uC704\uB97C \uAD74\uB824 \uC6A9\uC0AC\uB97C \uBAA8\uC73C\uACE0, \uB9C8\uC744\uC744 \uD0A4\uC6CC \uC800\uC8FC\uBC1B\uC740 \uD0D1\uC744 \uC624\uB974\uB294 \uC624\uD1A0\uBC30\uD2C0\uB7EC.",
+      "title": "굴러들어온 용사",
+      "summary": "주사위를 굴려 용사를 모으고, 마을을 키워 저주받은 탑을 오르는 오토배틀러.",
       "accent": "#E1AB57",
       "engine": "unity",
       "hasHero": true,
       "hasThumb": true,
       "latest": {
-        "version": "3.0.4",
-        "publishedAt": "2026-12-07T06:18:39.4591035+00:00",
-        "totalSize": 657988863,
-        "fileCount": 166,
-        "executable": "TowerVillageExpedition.exe"
+        "version": "3.0.8",
+        "publishedAt": "2026-12-07T14:23:32.6063336+00:00",
+        "totalSize": 658153382,
+        "fileCount": 165,
+        "executable": "AHeroRollsIn.exe"
       },
       "history": [
         {
+          "version": "3.0.8",
+          "publishedAt": "2026-12-07T14:23:32.6063336+00:00",
+          "notes": "굴러들어온 용사 3.0.8\n\n## 효과 카드\n- 보상을 담을 칸이 모자라면 판매 창을 먼저 엽니다. 필요한 칸을 비우면 같은 보상과 선택 상태로 돌아옵니다.\n- 보관함이 가득 찼을 때 장착 슬롯의 ×를 누르면 판매 창이 열립니다. 자리를 만들면 장착한 카드를 보관함으로 돌려보냅니다.\n\n## 주사위와 별 강화\n- Roll 결과에서 같은 숫자의 개수, 영입 단계, 희귀도를 따로 표시합니다.\n- 별 상한은 일반 1성, 희귀 2성, 영웅 3성, 전설 4성, 신화 5성입니다. 별을 올리려면 같은 직업과 영입 단계에서 다음 별에 해당하는 희귀도 이상을 뽑아야 합니다.\n- 미러, 반전, 사신, 복제, 변덕, 연금술, 전쟁 북의 특수 능력은 층마다 한 번 쓸 수 있습니다. 복제는 주사위를 실제로 추가할 때 횟수를 씁니다.\n\n## 화면과 안내\n- 촌장 의뢰와 주사위 공방에서 유물 상인 이름을 통일하고, 의뢰에 공방 탭 이름을 표시합니다.\n- Windows 실행 파일에 새 하얀 주사위 아이콘을 적용했습니다."
+        },
+        {
+          "version": "3.0.7",
+          "publishedAt": "2026-12-07T19:11:16.6863421+09:00",
+          "notes": "굴러들어온 용사 3.0.7\n\n## 마을\n- 건물 배지에 직업 아이콘, 성장 별, 레벨을 표시합니다. 배지를 누르면 건물 상세가 열립니다.\n- 배지와 건물 외곽선에 희귀도 색을 더 선명하게 표시합니다.\n- 건물 상세에서 스탯 아이콘, 항목명, 수치 사이에 여백을 두고 제목과 버튼을 정렬했습니다."
+        },
+        {
+          "version": "3.0.6",
+          "publishedAt": "2026-12-07T18:45:25.4396236+09:00",
+          "notes": "굴러들어온 용사 3.0.6\n\n## 효과 카드\n- 판매 목록에 카드 이름과 효과 설명을 다시 표시합니다. 선택한 카드 이름과 판매 버튼에서 가격을 확인할 수 있습니다."
+        },
+        {
+          "version": "3.0.5",
+          "publishedAt": "2026-12-07T18:39:38.6830079+09:00",
+          "notes": "굴러들어온 용사 3.0.5\n\n## Windows\n- 프로그램 이름과 창 제목을 굴러들어온 용사로 바꿨습니다.\n- 새 이름으로 처음 실행할 때 기존 저장과 설정을 이어받습니다.\n\n## 전투 보상\n- 금화가 많을수록 보상 상자의 금화 연출이 커집니다. 대박 상자에서는 또르가 나타나 금화 5배와 유물 1개를 꺼냅니다.\n- 첫 승리에서 대박 상자가 나오고, 그 뒤로는 늦어도 다섯 번째 원정의 첫 승리에서 다시 나옵니다. 일반 확률은 1%이며 연구로 최대 5%까지 올릴 수 있습니다.\n- 전투 배속 버튼에 새 화살표 이미지를 넣었습니다.\n\n## 건물과 모험가\n- 교체 창에 희귀도와 공격력·방어력·체력·공격 속도·치명타 확률을 표시합니다. 바뀌는 수치만 색으로 구분하고, 희귀도와 일부 수치가 떨어지는 교체는 한 번 더 확인합니다.\n- 건물 상세에 스킬과 별 강화 효과를 나눠 표시하고, 레벨과 별을 올리는 버튼을 정리했습니다. Roll 결과의 희귀도와 숫자를 분리하고, 건물이 모인 곳의 이름표 배치를 개선했습니다.\n- 일반 특성은 상시 능력치를 올립니다. 특출 재능 ‘행운의 손’은 층마다 무료 Roll 1회를 줍니다.\n\n## 상인과 아이템\n- 주사위·유물 상인은 상품 3칸을 채우고 두 번의 마을 귀환에 걸쳐 머뭅니다. 원정 기록이 쌓이면 더 좋은 상품이 나올 확률이 오르고, 방문마다 골드로 재고를 한 번 바꿀 수 있습니다.\n- 유물과 효과 카드의 판매 칸은 아이콘과 가격으로 표시합니다. 마우스를 올리면 이름과 효과를 볼 수 있습니다."
+        },
+        {
           "version": "3.0.4",
-          "publishedAt": "2026-12-07T06:18:39.4591035+00:00",
-          "notes": "\uAC8C\uC784 \uC5C5\uB370\uC774\uD2B8\uB294 \uAC8C\uC784 \uC791\uC5C5\uC2E4 \uB7F0\uCC98\uC5D0\uC11C \uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.\r\n\uAC8C\uC784 \uB0B4 \uD328\uCE58\uB178\uD2B8\uB294 \uC778\uD130\uB137 \uC5F0\uACB0 \uC5C6\uC774 \uBCFC \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+          "publishedAt": "2026-12-07T15:18:39.4591035+09:00",
+          "notes": "게임 업데이트는 게임 작업실 런처에서 할 수 있습니다.\r\n게임 내 패치노트는 인터넷 연결 없이 볼 수 있습니다."
         },
         {
           "version": "3.0.3",
-          "publishedAt": "2026-12-07T06:07:53.5577479+00:00",
-          "notes": "\uAC8C\uC784 \uC791\uC5C5\uC2E4 \uB7F0\uCC98\uC5D0\uC11C \uAD74\uB7EC\uB4E4\uC5B4\uC628 \uC6A9\uC0AC\uB97C \uC124\uCE58\uD558\uACE0 \uC5C5\uB370\uC774\uD2B8\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.\r\n\uBB34\uD55C\u00B7\uC870\uCEE4\u00B7\uCC3D\uC870\u00B7\uC30D\uC131\uC740 \uCE35\uB9C8\uB2E4 \uCCAB \uAD74\uB9BC\uC5D0\uB9CC \uD2B9\uC218 \uB2A5\uB825\uC774 \uCF1C\uC9D1\uB2C8\uB2E4. \uAC19\uC740 \uCE35\uC758 \uB2E4\uC74C \uAD74\uB9BC\uC5D0\uC11C\uB294 \uAE30\uBCF8 \uC8FC\uC0AC\uC704\uCC98\uB7FC \uC22B\uC790\uB9CC \uC149\uB2C8\uB2E4.\r\n\uC2DC\uAC04 \uC8FC\uC0AC\uC704\uB85C \uADF8 \uCCAB \uAD74\uB9BC\uC744 \uB418\uB3CC\uB9AC\uBA74 \uB2E4\uC2DC \uC4F8 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+          "publishedAt": "2026-12-07T15:07:53.5577479+09:00",
+          "notes": "게임 작업실 런처에서 굴러들어온 용사를 설치하고 업데이트할 수 있습니다.\r\n무한·조커·창조·쌍성은 층마다 첫 굴림에만 특수 능력이 켜집니다. 같은 층의 다음 굴림에서는 기본 주사위처럼 숫자만 셉니다.\r\n시간 주사위로 그 첫 굴림을 되돌리면 다시 쓸 수 있습니다."
         }
       ]
     },
     {
       "id": "guild",
-      "title": "\uC6D0\uC815 \uAE38\uB4DC",
-      "summary": "\uBAA8\uD5D8\uAC00\uB97C \uBAA8\uC544 \uBD80\uB300\uB97C \uAFB8\uB9AC\uACE0 \uB358\uC804\uC5D0 \uD30C\uACAC\uD558\uB294 \uAE38\uB4DC \uC6B4\uC601 \uAC8C\uC784\uC785\uB2C8\uB2E4.",
+      "title": "원정 길드",
+      "summary": "모험가를 모아 부대를 꾸리고 던전에 파견하는 길드 운영 게임입니다.",
       "accent": "#8F592F",
       "engine": "unity",
       "hasHero": true,
@@ -75,7 +95,7 @@
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-07T06:05:05.4076807+00:00",
-          "notes": "\uC6D0\uC815 \uAE38\uB4DC \uCCAB Windows \uACF5\uAC1C \uBC84\uC804\uC785\uB2C8\uB2E4.\n\n- \uBAA8\uD5D8\uAC00\uB97C \uC601\uC785\uD558\uACE0 \uBD80\uB300\uB97C \uD3B8\uC131\uD574 \uB358\uC804\uC73C\uB85C \uBCF4\uB0C5\uB2C8\uB2E4.\n- \uBD80\uB300\uB294 \uB358\uC804\uC744 \uD0D0\uD5D8\uD558\uACE0, \uD50C\uB808\uC774\uC5B4\uB294 \uC804\uD22C\uC640 \uD604\uC7A5 \uC0AC\uAC74\uC5D0 \uAC1C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.\n- \uADC0\uD658 \uBCF4\uACE0\uC5D0\uC11C \uC804\uB9AC\uD488\uACFC \uB300\uC6D0 \uC131\uC7A5\uC744 \uD655\uC778\uD569\uB2C8\uB2E4.\n- \uC885\uC774\uACB0\uC744 \uC785\uD78C 118\uC885\uC758 \uBAA8\uD5D8\uAC00\uB97C \uD68C\uAD00, \uBA85\uBD80, \uC804\uD22C\uC5D0\uC11C \uBCFC \uC218 \uC788\uC2B5\uB2C8\uB2E4.\n- \uBC14\uD0D5\uD654\uBA74 \uBAA8\uB4DC\uC5D0\uC11C \uC790\uB3D9 \uC6D0\uC815\uACFC \uADC0\uD658\uC744 \uC9C0\uCF1C\uBCFC \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+          "notes": "원정 길드 첫 Windows 공개 버전입니다.\n\n- 모험가를 영입하고 부대를 편성해 던전으로 보냅니다.\n- 부대는 던전을 탐험하고, 플레이어는 전투와 현장 사건에 개입할 수 있습니다.\n- 귀환 보고에서 전리품과 대원 성장을 확인합니다.\n- 종이결을 입힌 118종의 모험가를 회관, 명부, 전투에서 볼 수 있습니다.\n- 바탕화면 모드에서 자동 원정과 귀환을 지켜볼 수 있습니다."
         }
       ]
     }
@@ -85,7 +105,7 @@
     "publishedAt": "2026-12-07T14:31:50.3653998+00:00",
     "size": 61921238,
     "sha256": "33867d9cee1d617f8c53d75863bc659cbe3d2cebaae3e6849a5ad58907463134",
-    "notes": "\uC124\uCE58 \uC704\uCE58 \uC124\uC815(\uAE30\uBCF8 C:\\GameWorkshop), \uB7F0\uCC98 \uC544\uC774\uCF58",
+    "notes": "설치 위치 설정(기본 C:\\GameWorkshop), 런처 아이콘",
     "downloadUrl": "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.3/GameWorkshop.exe",
     "pageUrl": "https://jooyoung112233.github.io/game-workshop/"
   }
