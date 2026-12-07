@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.1",
-    "publishedAt":  "2026-12-07T06:28:42.9563503+00:00",
-    "size":  61758625,
-    "sha256":  "88670d767815751ed29b4cd6c09b5632d803503e2510176cfd744a6caba19d73",
-    "notes":  "런처 자동 업데이트: 새 런처를 알아서 받아 두고, 다시 시작하거나 닫았다 켜면 바뀝니다. 게임 삭제 버튼 추가(세이브는 남김).",
-    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.1/GameWorkshop.exe"
+    "version":  "0.3.2",
+    "publishedAt":  "2026-12-07T07:09:43.8911611+00:00",
+    "size":  61772313,
+    "sha256":  "955f4051ee0c0d7ab057f0275628c699727c442a0a415c5024c4631f1141eb1e",
+    "notes":  "피드백 기능 준비(받는 곳 설정 후 켜짐), 피드백 전송 안정성 개선.",
+    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.2/GameWorkshop.exe"
 }

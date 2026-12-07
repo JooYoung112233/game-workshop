@@ -76,12 +76,12 @@
     }
   ],
   "launcher": {
-    "version": "0.3.1",
-    "publishedAt": "2026-12-07T06:28:42.9563503+00:00",
-    "size": 61758625,
-    "sha256": "88670d767815751ed29b4cd6c09b5632d803503e2510176cfd744a6caba19d73",
-    "notes": "\uB7F0\uCC98 \uC790\uB3D9 \uC5C5\uB370\uC774\uD2B8: \uC0C8 \uB7F0\uCC98\uB97C \uC54C\uC544\uC11C \uBC1B\uC544 \uB450\uACE0, \uB2E4\uC2DC \uC2DC\uC791\uD558\uAC70\uB098 \uB2EB\uC558\uB2E4 \uCF1C\uBA74 \uBC14\uB01D\uB2C8\uB2E4. \uAC8C\uC784 \uC0AD\uC81C \uBC84\uD2BC \uCD94\uAC00(\uC138\uC774\uBE0C\uB294 \uB0A8\uAE40).",
-    "downloadUrl": "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.1/GameWorkshop.exe",
+    "version": "0.3.2",
+    "publishedAt": "2026-12-07T07:09:43.8911611+00:00",
+    "size": 61772313,
+    "sha256": "955f4051ee0c0d7ab057f0275628c699727c442a0a415c5024c4631f1141eb1e",
+    "notes": "\uD53C\uB4DC\uBC31 \uAE30\uB2A5 \uC900\uBE44(\uBC1B\uB294 \uACF3 \uC124\uC815 \uD6C4 \uCF1C\uC9D0), \uD53C\uB4DC\uBC31 \uC804\uC1A1 \uC548\uC815\uC131 \uAC1C\uC120.",
+    "downloadUrl": "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.2/GameWorkshop.exe",
     "pageUrl": "https://jooyoung112233.github.io/game-workshop/"
   }
 }
