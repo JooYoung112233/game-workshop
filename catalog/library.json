@@ -1,11 +1,35 @@
 {
-  "games": [],
+  "games": [
+    {
+      "id": "dusk",
+      "title": "해 지기 전",
+      "summary": "폐허가 된 마을과 시장에서 물자를 찾고, 좀비를 피해 정비소 지하 셸터로 돌아오는 생존 게임.",
+      "accent": "#E0844A",
+      "engine": "unreal",
+      "hasHero": true,
+      "hasThumb": true,
+      "latest": {
+        "version": "1.0.0",
+        "publishedAt": "2026-12-07T15:01:04.25782+09:00",
+        "totalSize": 939196635,
+        "fileCount": 35,
+        "executable": "before.exe"
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-07T15:01:04.25782+09:00",
+          "notes": "해 지기 전 Unreal Windows 64비트 첫 공개 빌드.\r\n정비소 지하 셸터에서 마을로 출정하고 하수구를 해금해 시장을 탐험하세요.\r\n셸터에서 시장까지 왕복 경로와 마을 출구를 확인했습니다."
+        }
+      ]
+    }
+  ],
   "launcher": {
     "version": "0.2.2",
-    "publishedAt": "2026-12-07T05:56:21.9745417+00:00",
+    "publishedAt": "2026-12-07T14:56:21.9745417+09:00",
     "size": 56274929,
     "sha256": "2cacef3f80c7706f8296f0c0b73322ae2adf31c901dc48393e7f7f203ddc1fb8",
-    "notes": "GitHub\uC5D0\uC11C \uAC8C\uC784\uC744 \uBC1B\uC2B5\uB2C8\uB2E4. \uCD08\uB300 \uCF54\uB4DC \uC5C6\uC774 \uC2E4\uD589\uD558\uBA74 \uBC14\uB85C \uAC8C\uC784 \uBAA9\uB85D\uC774 \uC5F4\uB9BD\uB2C8\uB2E4.",
+    "notes": "GitHub에서 게임을 받습니다. 초대 코드 없이 실행하면 바로 게임 목록이 열립니다.",
     "downloadUrl": "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.2.2/GameWorkshop-Launcher-0.2.2.zip",
     "pageUrl": "https://jooyoung112233.github.io/game-workshop/"
   }
