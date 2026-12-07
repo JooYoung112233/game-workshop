@@ -1,12 +1,12 @@
 {
   "games": [],
   "launcher": {
-    "version": "0.2.0",
-    "publishedAt": "2026-12-07T05:50:38.2286761+00:00",
-    "size": 56274830,
-    "sha256": "aadf34dcc55530977d4ed7504dcf8d9d2073cea9912abc2280bbe209ba4eb314",
+    "version": "0.2.1",
+    "publishedAt": "2026-12-07T05:52:11.5001172+00:00",
+    "size": 56274861,
+    "sha256": "2d8d5bf67244d6e4592d683e25e4283456ac893861bbd392f90e522dfec89741",
     "notes": "GitHub\uC5D0\uC11C \uAC8C\uC784\uC744 \uBC1B\uC2B5\uB2C8\uB2E4. \uCD08\uB300 \uCF54\uB4DC \uC5C6\uC774 \uC2E4\uD589\uD558\uBA74 \uBC14\uB85C \uAC8C\uC784 \uBAA9\uB85D\uC774 \uC5F4\uB9BD\uB2C8\uB2E4.",
-    "downloadUrl": "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.2.0/GameWorkshop-Launcher-0.2.0.zip",
+    "downloadUrl": "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.2.1/GameWorkshop-Launcher-0.2.1.zip",
     "pageUrl": "https://jooyoung112233.github.io/game-workshop/"
   }
 }
