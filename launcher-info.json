@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.2",
-    "publishedAt":  "2026-12-07T05:56:21.9745417+00:00",
-    "size":  56274929,
-    "sha256":  "2cacef3f80c7706f8296f0c0b73322ae2adf31c901dc48393e7f7f203ddc1fb8",
-    "notes":  "GitHub에서 게임을 받습니다. 초대 코드 없이 실행하면 바로 게임 목록이 열립니다.",
-    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.2.2/GameWorkshop-Launcher-0.2.2.zip"
+    "version":  "0.3.0",
+    "publishedAt":  "2026-12-07T06:12:25.0469838+00:00",
+    "size":  61752130,
+    "sha256":  "e2598ed41d225382ed14edaea30269447e3723fd2d2ad23ce35fe7bed9dac284",
+    "notes":  "exe 하나로 배포합니다. 초대 코드 없이 바로 게임 목록이 열립니다.",
+    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.0/GameWorkshop.exe"
 }
