@@ -1,0 +1,998 @@
+{
+  "gameId": "a-hero-rolls-in",
+  "version": "3.0.5",
+  "executable": "AHeroRollsIn.exe",
+  "arguments": "",
+  "notes": "굴러들어온 용사 3.0.5\n\n## Windows\n- 프로그램 이름과 창 제목을 굴러들어온 용사로 바꿨습니다.\n- 새 이름으로 처음 실행할 때 기존 저장과 설정을 이어받습니다.\n\n## 전투 보상\n- 금화가 많을수록 보상 상자의 금화 연출이 커집니다. 대박 상자에서는 또르가 나타나 금화 5배와 유물 1개를 꺼냅니다.\n- 첫 승리에서 대박 상자가 나오고, 그 뒤로는 늦어도 다섯 번째 원정의 첫 승리에서 다시 나옵니다. 일반 확률은 1%이며 연구로 최대 5%까지 올릴 수 있습니다.\n- 전투 배속 버튼에 새 화살표 이미지를 넣었습니다.\n\n## 건물과 모험가\n- 교체 창에 희귀도와 공격력·방어력·체력·공격 속도·치명타 확률을 표시합니다. 바뀌는 수치만 색으로 구분하고, 희귀도와 일부 수치가 떨어지는 교체는 한 번 더 확인합니다.\n- 건물 상세에 스킬과 별 강화 효과를 나눠 표시하고, 레벨과 별을 올리는 버튼을 정리했습니다. Roll 결과의 희귀도와 숫자를 분리하고, 건물이 모인 곳의 이름표 배치를 개선했습니다.\n- 일반 특성은 상시 능력치를 올립니다. 특출 재능 ‘행운의 손’은 층마다 무료 Roll 1회를 줍니다.\n\n## 상인과 아이템\n- 주사위·유물 상인은 상품 3칸을 채우고 두 번의 마을 귀환에 걸쳐 머뭅니다. 원정 기록이 쌓이면 더 좋은 상품이 나올 확률이 오르고, 방문마다 골드로 재고를 한 번 바꿀 수 있습니다.\n- 유물과 효과 카드의 판매 칸은 아이콘과 가격으로 표시합니다. 마우스를 올리면 이름과 효과를 볼 수 있습니다.",
+  "publishedAt": "2026-12-07T09:39:38.6830079+00:00",
+  "files": [
+    {
+      "path": "AHeroRollsIn_Data/app.info",
+      "size": 36,
+      "sha256": "2c2dd1ceed23c1f246a17793591eb0bf71a2214a1b09d489b97793e7d7fb2aff"
+    },
+    {
+      "path": "AHeroRollsIn_Data/boot.config",
+      "size": 156,
+      "sha256": "7c03d1a71b37d29325571fa32df14293a9036d057a95faced3d99d470973462d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/globalgamemanagers",
+      "size": 4172596,
+      "sha256": "e79c314ff57596dfbb8c7dbed33b79b7b1f9fd99aba7e0a226b5045ca846a548"
+    },
+    {
+      "path": "AHeroRollsIn_Data/globalgamemanagers.assets",
+      "size": 155424,
+      "sha256": "171e4fc0df826f228143acfdb848091d2026f3a0d003e5b6e69b3281ff393302"
+    },
+    {
+      "path": "AHeroRollsIn_Data/globalgamemanagers.assets.resS",
+      "size": 2796240,
+      "sha256": "39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a"
+    },
+    {
+      "path": "AHeroRollsIn_Data/level0",
+      "size": 5828,
+      "sha256": "b6da5a9064f846a758476408e6d7814fecc450a3e6898bc1e55024baa798c406"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Assembly-CSharp.dll",
+      "size": 1704448,
+      "sha256": "d9c2e5c39f92c5e3c5ec46799cb4d43514a31f7502470596a7c66420ab69128b"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/LayerLab.ArtMakerUnity.dll",
+      "size": 61440,
+      "sha256": "f4883f907cc2f230acf284ee0c746d4081157fef9ede888023011d4458cd8d23"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Lofelt.NiceVibrations.Demo.dll",
+      "size": 50176,
+      "sha256": "3463625220939fa3170f57eae94c41b82faa9d4f282ae5e15c5cba1f5fe8c957"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Lofelt.NiceVibrations.dll",
+      "size": 17408,
+      "sha256": "8ce0451d3d2c1f17a4578c2fc57ea3494228321bd87160abc9ca01b6ccb8ae8e"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Mono.Security.dll",
+      "size": 241152,
+      "sha256": "92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/MoreMountains.Tools.dll",
+      "size": 1423872,
+      "sha256": "10b249ad1586aa32d2a8b63ef9f992bf30842d71456a410ecd87593a41fd2607"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/mscorlib.dll",
+      "size": 4632064,
+      "sha256": "325180384a6768deb93a947fdfd727f934f157cda18588406d9a23a058b3f27a"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/netstandard.dll",
+      "size": 90112,
+      "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Newtonsoft.Json.dll",
+      "size": 691712,
+      "sha256": "a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Buffers.dll",
+      "size": 4608,
+      "sha256": "762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Collections.Immutable.dll",
+      "size": 252680,
+      "sha256": "5b1b1c83ba3d135c2fdfe425842fbe9c7432878b7e468623acb554c69b4c130f"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.ComponentModel.Composition.dll",
+      "size": 257024,
+      "sha256": "2d74ee9d7669ef1213b654ffab8dbc832760f326f9545878dd042ce2446bff7d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Configuration.dll",
+      "size": 124928,
+      "sha256": "e543172cfccd9c54b4bcddecfb15c5f79f51420decbf02ec2bcf7c9262da1493"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Core.dll",
+      "size": 1113088,
+      "sha256": "72d82316cfdf563cdf863846ad02235f4f3ef4d683c64960ec7e91ab791a80fe"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Data.DataSetExtensions.dll",
+      "size": 29696,
+      "sha256": "662991a396c5ef34874a625bb9728faff34a678c05d57044ecaadb7dfb409ba9"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Data.dll",
+      "size": 2125312,
+      "sha256": "c325bf447f31eac54388abaa7125bd1319382fe6f530131a5bfbacf0656dc219"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.dll",
+      "size": 2641920,
+      "sha256": "8f5b998fc54e48f4a82b7b497437cfe57d0a68777b78b236815043be623da5ae"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Drawing.dll",
+      "size": 489984,
+      "sha256": "2bdb3e7bc59fa58b476b8b2f0d12d77f6b022a09880cd075df350a9f9bb67e56"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.EnterpriseServices.dll",
+      "size": 44544,
+      "sha256": "b0fa8638f05eff3139afb460a0faa05b86d789aa5c1eda2178ee4ba789d6b11e"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.IO.Compression.dll",
+      "size": 114688,
+      "sha256": "50e8a3bc9002e1c9a242dfee0942e2be8fc50e298f6ea54341a60068c8a69d68"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.IO.Compression.FileSystem.dll",
+      "size": 18432,
+      "sha256": "deb882185d8c4905ac5c4e8d9206a4203c9e4dc99cb42412d014f68eb452e4e4"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Memory.dll",
+      "size": 4608,
+      "sha256": "c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Net.Http.dll",
+      "size": 122880,
+      "sha256": "14628b8397b7071829712a1d1ddbdb9feda28eae2277d7bdc3965139a6ffa4ec"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Numerics.dll",
+      "size": 119296,
+      "sha256": "4dd78336c15b233ba88d6962db2afe02b3691799124d2e4d629a2043537ceffa"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Reflection.Metadata.dll",
+      "size": 487584,
+      "sha256": "afcfd6c166fe0d59f45cc6363082806f6a7ea8ceed9dc6c75eec9fd79ccb5717"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll",
+      "size": 19256,
+      "sha256": "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Runtime.Serialization.dll",
+      "size": 934400,
+      "sha256": "1b6d47c7d985f037d094b7b1b535273a3c6d7daa77f4ecf922b85591a8571bfa"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Security.dll",
+      "size": 320000,
+      "sha256": "84b101003180436cbc7467a0a1f19bf065dffce7e4fc06b454ae5ab1fce4ee29"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.ServiceModel.Internals.dll",
+      "size": 215040,
+      "sha256": "65df19b2b50f6c9788e110c28524bde92b2f6bbb9a7fc30d16387b9c1b5d0455"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Transactions.dll",
+      "size": 35328,
+      "sha256": "01ac01859cbe2dfd53ce32f78ac203e0870afcaf05f109e97b90f28779340dda"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Xml.dll",
+      "size": 3160064,
+      "sha256": "674d7f02ed0e975ac7be7b4a6908ac182ae2f4eb7de10e79b9b54181917c40c9"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/System.Xml.Linq.dll",
+      "size": 136704,
+      "sha256": "75452bc7ee9ddee6e4a85cdec83570e06ee8cb6e1d5a07652d85cb65dedd2fca"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Unity.InternalAPIEngineBridge.004.dll",
+      "size": 4096,
+      "sha256": "3a6b9c23292f9ad3c8e141bd72c50c2153ff00b5d02d4ea21f6bd5181ba00913"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Unity.Pipeline.Attributes.dll",
+      "size": 10240,
+      "sha256": "a870aae12a4cfb1c1abc5c66d31323157e1108299c1610bcc6421e26c0a6e4c4"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Unity.Scripting.dll",
+      "size": 70576,
+      "sha256": "675d22e947e4217f010100bc44b28cbab7d018378ea0f6629a11e62441dea907"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/Unity.TextMeshPro.dll",
+      "size": 440832,
+      "sha256": "ce4c0fbdd110dfc561a38a10358c0c7656e589aee8496504c4b7cf98fe5dd314"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.AccessibilityModule.dll",
+      "size": 49584,
+      "sha256": "a067093f40a73d2bd973a722198146cdd8b4183bef1e83ebdc41b786b1d7273b"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
+      "size": 122280,
+      "sha256": "ed3c20a45c4a7711e4448dc24fb02c2cf8ad4822f412c8c2eb18c668a868b547"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.AIModule.dll",
+      "size": 87976,
+      "sha256": "9d97127ff9a6f6a898cdb40faa2092d350b4db06e09b752b5ebe08daf38b4dee"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.AMDModule.dll",
+      "size": 21936,
+      "sha256": "a388e28e90a72c053bc735e23e467c39a392c62174ca125e9309c87b44af0019"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+      "size": 121256,
+      "sha256": "f3bd40a7ff8cde390fa0c985cedb6eeeabf803f29fcf31d7a9f85d150fda5e60"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.AnimationModule.dll",
+      "size": 218024,
+      "sha256": "191b796aef03bd615f292f70f41d2e45e83c7077c3ca9fb7485e073e570d624a"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ARModule.dll",
+      "size": 27568,
+      "sha256": "32f7a5af6981c5557b185a05b742d34b0a40d7a7e08a79c92839b8221a925181"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.AssetBundleModule.dll",
+      "size": 42928,
+      "sha256": "2bae2067f6a547efa7dfa76a15764709f4f5a85faaf32faa37738db055e23804"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.AudioModule.dll",
+      "size": 142256,
+      "sha256": "ff21d35db415cc9fd563b5e7d718520f49d38bc380d9a9225a16beb8c8b6d298"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.BurstModule.dll",
+      "size": 337832,
+      "sha256": "69333895f5ceea55dd684e02ebc79af63e6f550c50fe14c3436864545de0f6d5"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ClothModule.dll",
+      "size": 38320,
+      "sha256": "9b1097a5cd75e0042d3e92d06f66969ad6397ff58279ab91fb6fa2af36b0f410"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ClusterInputModule.dll",
+      "size": 30120,
+      "sha256": "d79a2b9ecf4c515b9227546530033d4ff07025e6041bef8146d2587c5d5c5bfe"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+      "size": 28584,
+      "sha256": "570d3db46ea8f1b2ce4457ff1589874adb022fa5ea2c46049fe2ac51570e1196"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ContentLoadModule.dll",
+      "size": 56240,
+      "sha256": "42556c51636bad0428b86adc04c9fedf9772535cc1749a1ecb0c1fe527fe4dfe"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.CoreModule.dll",
+      "size": 2031528,
+      "sha256": "a4ff43651825f1d04f3ac964bd4488e74f901095c022f2c85b1fb7b6f87ac14d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.CrashReportingModule.dll",
+      "size": 28592,
+      "sha256": "18b32e46bd77397b19545abb785fd43f1d56cc275813f09eb2600d8ef84aaa2d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.DirectorModule.dll",
+      "size": 42920,
+      "sha256": "965be8aaef08713993a8b4cb6d2e45c80d3e5f2462df33f6bce55e1982902938"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.dll",
+      "size": 226216,
+      "sha256": "8f2aecd47f8d3a5bae0ba8939f644a20daa07b11dafe10edafce2d033ee137c4"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.DSPGraphModule.dll",
+      "size": 33704,
+      "sha256": "dde4ce6c1a3fa83340b60e9945d5741457a92e4d500a7c5f2b655ac26312b25d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.GameCenterModule.dll",
+      "size": 46512,
+      "sha256": "0949155eb445098098bac10d5671c63d864d323d024d3e12cd0cdfbd550abd82"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.GIModule.dll",
+      "size": 26032,
+      "sha256": "d6f92f4eb9552077e554613877d0c179dcb2e7999f956fd41823a39b3cf5d871"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+      "size": 14248,
+      "sha256": "74ebfb36fbba0395511e7e513e8a542aace9f2c3020d6a1fbc9c0603bdad35bd"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.GridModule.dll",
+      "size": 32680,
+      "sha256": "ff8696ba5613df9b3750585d323661bb13f20ae6af446928f8a4a0b76569c7b1"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
+      "size": 114608,
+      "sha256": "ace11e33999bede2870037e1f68a551573d44820b67116bc3b04d629c9f0e285"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.HierarchyModule.dll",
+      "size": 117160,
+      "sha256": "8719d253dcf46d4a11d546ac9d526ced75a9943073290c2e61da9e5a8672bfb8"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.HotReloadModule.dll",
+      "size": 26032,
+      "sha256": "35d3671048774af1a3a2b6024ce6ac0bf739aef0003ca395715a04d92f7c2ff7"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.IdentifiersModule.dll",
+      "size": 16808,
+      "sha256": "ec33256d8bd00fd7de875268018a23b76b98e02d1fb706fdfd9d83ac9cdfff99"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ImageConversionModule.dll",
+      "size": 34216,
+      "sha256": "b83611ccb2b6c64e9f430bc00e06bab2d51fcaa9d4a5d5f50ceedd94e66342b0"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.IMGUIModule.dll",
+      "size": 192432,
+      "sha256": "6183ca7abd6a80a9ec65c49509a1e6bdf1277fa4c1f86bd13e727bdedb63fd7d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.InputForUIModule.dll",
+      "size": 56744,
+      "sha256": "0293a202bc982a05fb86e683d99d0ce1fd90700b0ebdcb8a9ee423010304bd8f"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.InputLegacyModule.dll",
+      "size": 42920,
+      "sha256": "7ad1edbbe199940a67b77476fade59162d6d8f33fea32db6e09a26d1390debeb"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.InputModule.dll",
+      "size": 32688,
+      "sha256": "27694a3c2db0a3293b192c2e84531fb84b7e77377aa7d834a900c3cde76c2a03"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.InsightsModule.dll",
+      "size": 15784,
+      "sha256": "f7053a003a6c1c8f45b3e87b6022402762aaecd369d34adb441930874790b310"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+      "size": 29104,
+      "sha256": "c9edcc787b93dfcba880a23210914cd50ff4188c8ccb45f364ac7094a55e9260"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.LocalizationModule.dll",
+      "size": 29104,
+      "sha256": "7c870065eb6065a113e858c6187ea4b3a24b30ad4857a07829454e9690adfa79"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ManagedKernelModule.dll",
+      "size": 14248,
+      "sha256": "643594a8294fadaaa30cae8af6b914c91ba2c8a5ede9e6ed220853929529b5eb"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.MarshallingModule.dll",
+      "size": 100784,
+      "sha256": "4e470085dbd249d7fedb407fb4703d8ae3972dc3aba8be14aea03d1ec0c22e77"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.MathematicsModule.dll",
+      "size": 740776,
+      "sha256": "7f30e09cc76496cef3eef2e49ac27be710f79e692abd3a6008cbe49ffd275ab0"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.MultiplayerModule.dll",
+      "size": 18352,
+      "sha256": "0a941156abe57651ee2de82e54cc41e8f9a0d8dc1e118c4d374e271ffede0467"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.NVIDIAModule.dll",
+      "size": 41384,
+      "sha256": "31d2727117c6d7ac19cb973bc650798bf2bf6d5ba2d5c215edac9a726a8221ae"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+      "size": 170928,
+      "sha256": "f451e58b4df6bfd0b4031ea5d706179c87a8db403893cb9457354f28396dacac"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+      "size": 27056,
+      "sha256": "bf0a3ec099f0891d23b97c6ae77e0399ddf94a46938370c7034025edf8a10fee"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.Physics2DModule.dll",
+      "size": 222640,
+      "sha256": "8146982c509b58677baf72605bed85904278026660578cfc426296e86e7b4124"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
+      "size": 14256,
+      "sha256": "542ef1ca9a1e3c71131d158bfcc90e1de15c33b79e53e267529b0510ce0e56f1"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.PhysicsCore2DModule.dll",
+      "size": 482216,
+      "sha256": "7634aea1ecffe57c2cf60f941b36beb1d15630df646424e404ae57ec64ad93bc"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.PhysicsModule.dll",
+      "size": 181672,
+      "sha256": "966c2f14a9d11a75d8faa9ed24ef70bfdf7ba4dee932742941404c2716cf6978"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.PropertiesModule.dll",
+      "size": 124848,
+      "sha256": "8253b8b7ffb181f3e64708625767c980a79526cea7f0c7b9dceba6d138a55c3d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.RenderAs2DModule.dll",
+      "size": 27560,
+      "sha256": "bc35b711ac92b359c17fea9156a03d7b6193c0c77d59ca5b77afc62acdcbdd48"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+      "size": 26024,
+      "sha256": "9a8e1eb0ee6bb074abafb4841c7299331d900d3e2ba2471c8a5d9d2eb5d821c9"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+      "size": 28080,
+      "sha256": "c9ec75b533384226824565b956097e02db890fd27539b6947bb73c58227f6a42"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ScriptingModule.dll",
+      "size": 65960,
+      "sha256": "2a5a04a965b99197b26e0b0b51a583d05e40666e3eb7e0180b79f520dc714fd0"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
+      "size": 26024,
+      "sha256": "c0fb89d00f7dbfc8130fe24d0f2b393411ccf163ba62d9bcdb7d50a27b3e43b9"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+      "size": 30632,
+      "sha256": "49b525268f1cda9ebdd984d1e7a724ef982b7f835fa40c6d9c1eac79c03f29dd"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+      "size": 34224,
+      "sha256": "5082cfab7a3896c65d6b920a2604cb820401c28261e885bff87b72639b497e6e"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.StreamingModule.dll",
+      "size": 28080,
+      "sha256": "52263d3dc0795edd1dabc6393417fc6d15e7f144edd32e22d5b2c39ec4d76648"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.SubstanceModule.dll",
+      "size": 31144,
+      "sha256": "2ed8d3bd82eb1e40385b4d577c1b4d461173cd0445056c1ff2180fe553bf4ab2"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.SubsystemsModule.dll",
+      "size": 43432,
+      "sha256": "51eead22327f6f46cf11d760e7a3f5a34341d4089f0f5681bc2e3482883eaf4d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TerrainModule.dll",
+      "size": 132520,
+      "sha256": "d4442901d43aee9d289564cee59fa28d7b616e522b6dfc8b1c3df914381d3e9a"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+      "size": 27568,
+      "sha256": "62e7aeaf29594249fd9f572a3991f65cfb399e301b64b0497aa13a026726dd1d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TetgenModule.dll",
+      "size": 26024,
+      "sha256": "d8c129be2396cb2d1e63a5d356f79adadfb82b7376906172957e71b07028e141"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+      "size": 86448,
+      "sha256": "d53877f277aaed9731c8b9f955aa1ad98f2b4d4de6a4a21f90e6483ee3f7c6be"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+      "size": 315312,
+      "sha256": "662a57aaf638c27a228f1e75fbd4309afcd997e736dc6b3d3ecb581eac6a491a"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TextRenderingModule.dll",
+      "size": 39344,
+      "sha256": "2e154abda11d93bd18028fae316b3b26b4dba954f9b6d4b2bf3c8393384ece1b"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TilemapModule.dll",
+      "size": 76208,
+      "sha256": "208ae0b88a1cdeeb116234778f415de2f330f85300c121df9ffe521f74202a93"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TimelineFoundationModule.dll",
+      "size": 167336,
+      "sha256": "a0e1dbb79e658387fefc47c057947319f1951f56bc78fd0a9472cd32850b115f"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.TLSModule.dll",
+      "size": 34224,
+      "sha256": "4599e0202cf2597a3266e8a31a1b8c961b32f588347b8422c618bde7b26e4d41"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.U2DRuntimeModule.dll",
+      "size": 73648,
+      "sha256": "5682773b5dda194f667f64e5de20ad9fa287555c9e9f3d2e4bc0b6a1f1dccf50"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UI.dll",
+      "size": 271360,
+      "sha256": "99af00ac76e91bc8066072ae285efd9eec0a2874f379d66569301aec4d95603c"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UIElementsModule.dll",
+      "size": 2557872,
+      "sha256": "40279037984e1ded918080be35928e6d1ba420e4194d25bf5c654d13efd1c9d2"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UIModule.dll",
+      "size": 57264,
+      "sha256": "46d7f82d84ca37efef674e03d3a202232ff2f0eff1306abfee035c823f28107a"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UmbraModule.dll",
+      "size": 26024,
+      "sha256": "0f26c41a5a2b69301e6106e95d2d1d1ef8d65455a1d2d0fdf3e706e027ca0b59"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+      "size": 36776,
+      "sha256": "0ce6ca47d5732812a039682819eddc0ef36dc0ddb7afc97e8bf3b32a60f78177"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+      "size": 61872,
+      "sha256": "28073904d6a8a845ad872b0a8075a63c0a404d35917b19254e92302656149934"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityConnectModule.dll",
+      "size": 29616,
+      "sha256": "4903e04c1640b933e1700204cdf99ca3881ff46c96111ee3010d42e64f9f61d4"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityConsentModule.dll",
+      "size": 16304,
+      "sha256": "d7a3f6ad6ae96f93c02568de1cac3dc6f0c9d0fc34fd4ef311d6d60615d78cdc"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityCurlModule.dll",
+      "size": 28072,
+      "sha256": "bafbe96717984c13cbbfaff86d2bcbbf6b34f2db9dd4ec682b9a5875490822c6"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "size": 30640,
+      "sha256": "e50f3cf1bd19431fb49cb8d450d7180dcb0ac68c97f0eeaae5556cd50e207317"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+      "size": 30632,
+      "sha256": "1640aac7dcaddcabed3844a8d25f5fb367d79d19a7a56fc0f63d7816c2727d9e"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+      "size": 81328,
+      "sha256": "112a76e6896ebbb4f0893bf8e22ea2196a58b7bce130893098d74696f69f0d53"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+      "size": 29616,
+      "sha256": "86a0c51e45b8fb4358555e3d2a01ef7b61a1d8ebd145082227696c1b87054f81"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+      "size": 35240,
+      "sha256": "f73aa2d71c5e86b6d077878684ecdb47e205462107e8de4e60f96e7cb6fb14d9"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
+      "size": 235432,
+      "sha256": "7c74885585ad47743fd890d3cf58b7b4a0589099c3ba31b4f1753a63f13e3242"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.VehiclesModule.dll",
+      "size": 33192,
+      "sha256": "c8de629232415cc082e47a19f4039a067cad2ed1ebad66295aa3d57538b533ea"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.VFXModule.dll",
+      "size": 82344,
+      "sha256": "da67d6324a603664762d30b989bc979ddbda9265a2ce0eb5fd7c72c737c6c8e0"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.VideoModule.dll",
+      "size": 48560,
+      "sha256": "80869ae973a0544eb8fe011f4cf0b83f217ffce6683ce30ad67ddb8b59830f74"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+      "size": 43952,
+      "sha256": "db4978a4c478c120058b4ef96fe062c9d67f4bf05dcc05a2f5eaad80b61ef3e7"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.WindModule.dll",
+      "size": 28592,
+      "sha256": "2741052c816b376624c1388ace8eea044ff8f639a402ebc5b1b6c31e9e055e7e"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Managed/UnityEngine.XRModule.dll",
+      "size": 96176,
+      "sha256": "23e640e27c5a0c73d6aa030704bc44469a6856101afb59c4d51a0280477eb770"
+    },
+    {
+      "path": "AHeroRollsIn_Data/resources.assets",
+      "size": 50981720,
+      "sha256": "8d5a8eefbe3f6ac1711f01f9fb14fcfc92f46ec5fa9925db6eb5118f2f8df07d"
+    },
+    {
+      "path": "AHeroRollsIn_Data/resources.assets.resS",
+      "size": 496096720,
+      "sha256": "0bf5978ecc7d1192894861f369416e8a745c6e74fcdb77999a8d6dab38a96ba1"
+    },
+    {
+      "path": "AHeroRollsIn_Data/resources.resource",
+      "size": 6099424,
+      "sha256": "1b4bb34f9a850102f7205433664bc477d27c5941f4342a2eac0d50ab62031f56"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Resources/unity default resources",
+      "size": 5919584,
+      "sha256": "696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61"
+    },
+    {
+      "path": "AHeroRollsIn_Data/Resources/unity_builtin_extra",
+      "size": 550148,
+      "sha256": "b3ab4018c85cadbf56c2426b1cec65e69145ad57b46773ef8053113888ab2edd"
+    },
+    {
+      "path": "AHeroRollsIn_Data/RuntimeInitializeOnLoads.json",
+      "size": 16241,
+      "sha256": "9110af950b2e132f42158fd66f8657d6ba602a3adef28c330a6f81687f147be7"
+    },
+    {
+      "path": "AHeroRollsIn_Data/ScriptingAssemblies.json",
+      "size": 3659,
+      "sha256": "269febfe310d3cbf94676995d35f985b33edebaa3ae6a5389e712c6eed71a398"
+    },
+    {
+      "path": "AHeroRollsIn_Data/sharedassets0.assets",
+      "size": 5600,
+      "sha256": "899ad718a7a50b048aaecea7cfcf4923bfdff45d8f257086df13401f76958d9b"
+    },
+    {
+      "path": "AHeroRollsIn_Data/sharedassets0.assets.resS",
+      "size": 524288,
+      "sha256": "87a4847eade1de49f6aac782a74b9929acbdb3c0f8b36d7750474215f1880479"
+    },
+    {
+      "path": "AHeroRollsIn.exe",
+      "size": 667136,
+      "sha256": "64c123d06925c94979acc4c1a2500d8448b78fce47c290600ba8217c9785e9a7"
+    },
+    {
+      "path": "D3D12/D3D12Core.dll",
+      "size": 4725304,
+      "sha256": "625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052"
+    },
+    {
+      "path": "dstorage.dll",
+      "size": 206904,
+      "sha256": "cae65787f61514bec6f012f44546e68b19e39d8854a9ab52af813370d44b272a"
+    },
+    {
+      "path": "dstoragecore.dll",
+      "size": 1482784,
+      "sha256": "cf85b19a92a8276f8baca0db9bbcd60735bad50768deb303d310e84d5f4fdd11"
+    },
+    {
+      "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "size": 7835568,
+      "sha256": "e7a5e2082ec83ae357327a85fbc66228db527a013f0550d12027cccd96aa6192"
+    },
+    {
+      "path": "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+      "size": 611240,
+      "sha256": "11055e1101c73f4a7dc9d9f964a7dfa15e8c453c3154ec27aeb939ac29da6db0"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/machine.config",
+      "size": 29066,
+      "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/settings.map",
+      "size": 2622,
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/web.config",
+      "size": 11635,
+      "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/machine.config",
+      "size": 33598,
+      "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/settings.map",
+      "size": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/web.config",
+      "size": 18802,
+      "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/machine.config",
+      "size": 34056,
+      "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/settings.map",
+      "size": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/web.config",
+      "size": 18811,
+      "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/browscap.ini",
+      "size": 311984,
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/config",
+      "size": 3815,
+      "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/mconfig/config.xml",
+      "size": 25817,
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d"
+    },
+    {
+      "path": "UnityCrashHandler64.exe",
+      "size": 1773992,
+      "sha256": "64ddabcb2bc77022bf3766cc4ba7d6398a98f181efac120c746bc74387b70604"
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "size": 38788016,
+      "sha256": "778d96b90e735c2b31ece3c2716a252197bdb8ddd4d71521a507a1a75f365a8d"
+    }
+  ],
+  "assetUrls": {
+    "2c2dd1ceed23c1f246a17793591eb0bf71a2214a1b09d489b97793e7d7fb2aff": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/2c2dd1ceed23c1f246a17793591eb0bf71a2214a1b09d489b97793e7d7fb2aff",
+    "7c03d1a71b37d29325571fa32df14293a9036d057a95faced3d99d470973462d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/7c03d1a71b37d29325571fa32df14293a9036d057a95faced3d99d470973462d",
+    "e79c314ff57596dfbb8c7dbed33b79b7b1f9fd99aba7e0a226b5045ca846a548": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e79c314ff57596dfbb8c7dbed33b79b7b1f9fd99aba7e0a226b5045ca846a548",
+    "171e4fc0df826f228143acfdb848091d2026f3a0d003e5b6e69b3281ff393302": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/171e4fc0df826f228143acfdb848091d2026f3a0d003e5b6e69b3281ff393302",
+    "39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a",
+    "b6da5a9064f846a758476408e6d7814fecc450a3e6898bc1e55024baa798c406": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/b6da5a9064f846a758476408e6d7814fecc450a3e6898bc1e55024baa798c406",
+    "d9c2e5c39f92c5e3c5ec46799cb4d43514a31f7502470596a7c66420ab69128b": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/d9c2e5c39f92c5e3c5ec46799cb4d43514a31f7502470596a7c66420ab69128b",
+    "f4883f907cc2f230acf284ee0c746d4081157fef9ede888023011d4458cd8d23": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/f4883f907cc2f230acf284ee0c746d4081157fef9ede888023011d4458cd8d23",
+    "3463625220939fa3170f57eae94c41b82faa9d4f282ae5e15c5cba1f5fe8c957": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/3463625220939fa3170f57eae94c41b82faa9d4f282ae5e15c5cba1f5fe8c957",
+    "8ce0451d3d2c1f17a4578c2fc57ea3494228321bd87160abc9ca01b6ccb8ae8e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/8ce0451d3d2c1f17a4578c2fc57ea3494228321bd87160abc9ca01b6ccb8ae8e",
+    "92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6",
+    "10b249ad1586aa32d2a8b63ef9f992bf30842d71456a410ecd87593a41fd2607": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/10b249ad1586aa32d2a8b63ef9f992bf30842d71456a410ecd87593a41fd2607",
+    "325180384a6768deb93a947fdfd727f934f157cda18588406d9a23a058b3f27a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/325180384a6768deb93a947fdfd727f934f157cda18588406d9a23a058b3f27a",
+    "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5",
+    "a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f",
+    "762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb",
+    "5b1b1c83ba3d135c2fdfe425842fbe9c7432878b7e468623acb554c69b4c130f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/5b1b1c83ba3d135c2fdfe425842fbe9c7432878b7e468623acb554c69b4c130f",
+    "2d74ee9d7669ef1213b654ffab8dbc832760f326f9545878dd042ce2446bff7d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/2d74ee9d7669ef1213b654ffab8dbc832760f326f9545878dd042ce2446bff7d",
+    "e543172cfccd9c54b4bcddecfb15c5f79f51420decbf02ec2bcf7c9262da1493": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e543172cfccd9c54b4bcddecfb15c5f79f51420decbf02ec2bcf7c9262da1493",
+    "72d82316cfdf563cdf863846ad02235f4f3ef4d683c64960ec7e91ab791a80fe": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/72d82316cfdf563cdf863846ad02235f4f3ef4d683c64960ec7e91ab791a80fe",
+    "662991a396c5ef34874a625bb9728faff34a678c05d57044ecaadb7dfb409ba9": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/662991a396c5ef34874a625bb9728faff34a678c05d57044ecaadb7dfb409ba9",
+    "c325bf447f31eac54388abaa7125bd1319382fe6f530131a5bfbacf0656dc219": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/c325bf447f31eac54388abaa7125bd1319382fe6f530131a5bfbacf0656dc219",
+    "8f5b998fc54e48f4a82b7b497437cfe57d0a68777b78b236815043be623da5ae": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/8f5b998fc54e48f4a82b7b497437cfe57d0a68777b78b236815043be623da5ae",
+    "2bdb3e7bc59fa58b476b8b2f0d12d77f6b022a09880cd075df350a9f9bb67e56": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/2bdb3e7bc59fa58b476b8b2f0d12d77f6b022a09880cd075df350a9f9bb67e56",
+    "b0fa8638f05eff3139afb460a0faa05b86d789aa5c1eda2178ee4ba789d6b11e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/b0fa8638f05eff3139afb460a0faa05b86d789aa5c1eda2178ee4ba789d6b11e",
+    "50e8a3bc9002e1c9a242dfee0942e2be8fc50e298f6ea54341a60068c8a69d68": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/50e8a3bc9002e1c9a242dfee0942e2be8fc50e298f6ea54341a60068c8a69d68",
+    "deb882185d8c4905ac5c4e8d9206a4203c9e4dc99cb42412d014f68eb452e4e4": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/deb882185d8c4905ac5c4e8d9206a4203c9e4dc99cb42412d014f68eb452e4e4",
+    "c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a",
+    "14628b8397b7071829712a1d1ddbdb9feda28eae2277d7bdc3965139a6ffa4ec": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/14628b8397b7071829712a1d1ddbdb9feda28eae2277d7bdc3965139a6ffa4ec",
+    "4dd78336c15b233ba88d6962db2afe02b3691799124d2e4d629a2043537ceffa": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/4dd78336c15b233ba88d6962db2afe02b3691799124d2e4d629a2043537ceffa",
+    "afcfd6c166fe0d59f45cc6363082806f6a7ea8ceed9dc6c75eec9fd79ccb5717": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/afcfd6c166fe0d59f45cc6363082806f6a7ea8ceed9dc6c75eec9fd79ccb5717",
+    "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297",
+    "1b6d47c7d985f037d094b7b1b535273a3c6d7daa77f4ecf922b85591a8571bfa": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/1b6d47c7d985f037d094b7b1b535273a3c6d7daa77f4ecf922b85591a8571bfa",
+    "84b101003180436cbc7467a0a1f19bf065dffce7e4fc06b454ae5ab1fce4ee29": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/84b101003180436cbc7467a0a1f19bf065dffce7e4fc06b454ae5ab1fce4ee29",
+    "65df19b2b50f6c9788e110c28524bde92b2f6bbb9a7fc30d16387b9c1b5d0455": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/65df19b2b50f6c9788e110c28524bde92b2f6bbb9a7fc30d16387b9c1b5d0455",
+    "01ac01859cbe2dfd53ce32f78ac203e0870afcaf05f109e97b90f28779340dda": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/01ac01859cbe2dfd53ce32f78ac203e0870afcaf05f109e97b90f28779340dda",
+    "674d7f02ed0e975ac7be7b4a6908ac182ae2f4eb7de10e79b9b54181917c40c9": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/674d7f02ed0e975ac7be7b4a6908ac182ae2f4eb7de10e79b9b54181917c40c9",
+    "75452bc7ee9ddee6e4a85cdec83570e06ee8cb6e1d5a07652d85cb65dedd2fca": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/75452bc7ee9ddee6e4a85cdec83570e06ee8cb6e1d5a07652d85cb65dedd2fca",
+    "3a6b9c23292f9ad3c8e141bd72c50c2153ff00b5d02d4ea21f6bd5181ba00913": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/3a6b9c23292f9ad3c8e141bd72c50c2153ff00b5d02d4ea21f6bd5181ba00913",
+    "a870aae12a4cfb1c1abc5c66d31323157e1108299c1610bcc6421e26c0a6e4c4": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/a870aae12a4cfb1c1abc5c66d31323157e1108299c1610bcc6421e26c0a6e4c4",
+    "675d22e947e4217f010100bc44b28cbab7d018378ea0f6629a11e62441dea907": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/675d22e947e4217f010100bc44b28cbab7d018378ea0f6629a11e62441dea907",
+    "ce4c0fbdd110dfc561a38a10358c0c7656e589aee8496504c4b7cf98fe5dd314": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/ce4c0fbdd110dfc561a38a10358c0c7656e589aee8496504c4b7cf98fe5dd314",
+    "a067093f40a73d2bd973a722198146cdd8b4183bef1e83ebdc41b786b1d7273b": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/a067093f40a73d2bd973a722198146cdd8b4183bef1e83ebdc41b786b1d7273b",
+    "ed3c20a45c4a7711e4448dc24fb02c2cf8ad4822f412c8c2eb18c668a868b547": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/ed3c20a45c4a7711e4448dc24fb02c2cf8ad4822f412c8c2eb18c668a868b547",
+    "9d97127ff9a6f6a898cdb40faa2092d350b4db06e09b752b5ebe08daf38b4dee": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/9d97127ff9a6f6a898cdb40faa2092d350b4db06e09b752b5ebe08daf38b4dee",
+    "a388e28e90a72c053bc735e23e467c39a392c62174ca125e9309c87b44af0019": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/a388e28e90a72c053bc735e23e467c39a392c62174ca125e9309c87b44af0019",
+    "f3bd40a7ff8cde390fa0c985cedb6eeeabf803f29fcf31d7a9f85d150fda5e60": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/f3bd40a7ff8cde390fa0c985cedb6eeeabf803f29fcf31d7a9f85d150fda5e60",
+    "191b796aef03bd615f292f70f41d2e45e83c7077c3ca9fb7485e073e570d624a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/191b796aef03bd615f292f70f41d2e45e83c7077c3ca9fb7485e073e570d624a",
+    "32f7a5af6981c5557b185a05b742d34b0a40d7a7e08a79c92839b8221a925181": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/32f7a5af6981c5557b185a05b742d34b0a40d7a7e08a79c92839b8221a925181",
+    "2bae2067f6a547efa7dfa76a15764709f4f5a85faaf32faa37738db055e23804": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/2bae2067f6a547efa7dfa76a15764709f4f5a85faaf32faa37738db055e23804",
+    "ff21d35db415cc9fd563b5e7d718520f49d38bc380d9a9225a16beb8c8b6d298": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/ff21d35db415cc9fd563b5e7d718520f49d38bc380d9a9225a16beb8c8b6d298",
+    "69333895f5ceea55dd684e02ebc79af63e6f550c50fe14c3436864545de0f6d5": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/69333895f5ceea55dd684e02ebc79af63e6f550c50fe14c3436864545de0f6d5",
+    "9b1097a5cd75e0042d3e92d06f66969ad6397ff58279ab91fb6fa2af36b0f410": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/9b1097a5cd75e0042d3e92d06f66969ad6397ff58279ab91fb6fa2af36b0f410",
+    "d79a2b9ecf4c515b9227546530033d4ff07025e6041bef8146d2587c5d5c5bfe": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/d79a2b9ecf4c515b9227546530033d4ff07025e6041bef8146d2587c5d5c5bfe",
+    "570d3db46ea8f1b2ce4457ff1589874adb022fa5ea2c46049fe2ac51570e1196": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/570d3db46ea8f1b2ce4457ff1589874adb022fa5ea2c46049fe2ac51570e1196",
+    "42556c51636bad0428b86adc04c9fedf9772535cc1749a1ecb0c1fe527fe4dfe": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/42556c51636bad0428b86adc04c9fedf9772535cc1749a1ecb0c1fe527fe4dfe",
+    "a4ff43651825f1d04f3ac964bd4488e74f901095c022f2c85b1fb7b6f87ac14d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/a4ff43651825f1d04f3ac964bd4488e74f901095c022f2c85b1fb7b6f87ac14d",
+    "18b32e46bd77397b19545abb785fd43f1d56cc275813f09eb2600d8ef84aaa2d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/18b32e46bd77397b19545abb785fd43f1d56cc275813f09eb2600d8ef84aaa2d",
+    "965be8aaef08713993a8b4cb6d2e45c80d3e5f2462df33f6bce55e1982902938": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/965be8aaef08713993a8b4cb6d2e45c80d3e5f2462df33f6bce55e1982902938",
+    "8f2aecd47f8d3a5bae0ba8939f644a20daa07b11dafe10edafce2d033ee137c4": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/8f2aecd47f8d3a5bae0ba8939f644a20daa07b11dafe10edafce2d033ee137c4",
+    "dde4ce6c1a3fa83340b60e9945d5741457a92e4d500a7c5f2b655ac26312b25d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/dde4ce6c1a3fa83340b60e9945d5741457a92e4d500a7c5f2b655ac26312b25d",
+    "0949155eb445098098bac10d5671c63d864d323d024d3e12cd0cdfbd550abd82": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/0949155eb445098098bac10d5671c63d864d323d024d3e12cd0cdfbd550abd82",
+    "d6f92f4eb9552077e554613877d0c179dcb2e7999f956fd41823a39b3cf5d871": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/d6f92f4eb9552077e554613877d0c179dcb2e7999f956fd41823a39b3cf5d871",
+    "74ebfb36fbba0395511e7e513e8a542aace9f2c3020d6a1fbc9c0603bdad35bd": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/74ebfb36fbba0395511e7e513e8a542aace9f2c3020d6a1fbc9c0603bdad35bd",
+    "ff8696ba5613df9b3750585d323661bb13f20ae6af446928f8a4a0b76569c7b1": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/ff8696ba5613df9b3750585d323661bb13f20ae6af446928f8a4a0b76569c7b1",
+    "ace11e33999bede2870037e1f68a551573d44820b67116bc3b04d629c9f0e285": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/ace11e33999bede2870037e1f68a551573d44820b67116bc3b04d629c9f0e285",
+    "8719d253dcf46d4a11d546ac9d526ced75a9943073290c2e61da9e5a8672bfb8": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/8719d253dcf46d4a11d546ac9d526ced75a9943073290c2e61da9e5a8672bfb8",
+    "35d3671048774af1a3a2b6024ce6ac0bf739aef0003ca395715a04d92f7c2ff7": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/35d3671048774af1a3a2b6024ce6ac0bf739aef0003ca395715a04d92f7c2ff7",
+    "ec33256d8bd00fd7de875268018a23b76b98e02d1fb706fdfd9d83ac9cdfff99": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/ec33256d8bd00fd7de875268018a23b76b98e02d1fb706fdfd9d83ac9cdfff99",
+    "b83611ccb2b6c64e9f430bc00e06bab2d51fcaa9d4a5d5f50ceedd94e66342b0": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/b83611ccb2b6c64e9f430bc00e06bab2d51fcaa9d4a5d5f50ceedd94e66342b0",
+    "6183ca7abd6a80a9ec65c49509a1e6bdf1277fa4c1f86bd13e727bdedb63fd7d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/6183ca7abd6a80a9ec65c49509a1e6bdf1277fa4c1f86bd13e727bdedb63fd7d",
+    "0293a202bc982a05fb86e683d99d0ce1fd90700b0ebdcb8a9ee423010304bd8f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/0293a202bc982a05fb86e683d99d0ce1fd90700b0ebdcb8a9ee423010304bd8f",
+    "7ad1edbbe199940a67b77476fade59162d6d8f33fea32db6e09a26d1390debeb": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/7ad1edbbe199940a67b77476fade59162d6d8f33fea32db6e09a26d1390debeb",
+    "27694a3c2db0a3293b192c2e84531fb84b7e77377aa7d834a900c3cde76c2a03": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/27694a3c2db0a3293b192c2e84531fb84b7e77377aa7d834a900c3cde76c2a03",
+    "f7053a003a6c1c8f45b3e87b6022402762aaecd369d34adb441930874790b310": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/f7053a003a6c1c8f45b3e87b6022402762aaecd369d34adb441930874790b310",
+    "c9edcc787b93dfcba880a23210914cd50ff4188c8ccb45f364ac7094a55e9260": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/c9edcc787b93dfcba880a23210914cd50ff4188c8ccb45f364ac7094a55e9260",
+    "7c870065eb6065a113e858c6187ea4b3a24b30ad4857a07829454e9690adfa79": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/7c870065eb6065a113e858c6187ea4b3a24b30ad4857a07829454e9690adfa79",
+    "643594a8294fadaaa30cae8af6b914c91ba2c8a5ede9e6ed220853929529b5eb": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/643594a8294fadaaa30cae8af6b914c91ba2c8a5ede9e6ed220853929529b5eb",
+    "4e470085dbd249d7fedb407fb4703d8ae3972dc3aba8be14aea03d1ec0c22e77": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/4e470085dbd249d7fedb407fb4703d8ae3972dc3aba8be14aea03d1ec0c22e77",
+    "7f30e09cc76496cef3eef2e49ac27be710f79e692abd3a6008cbe49ffd275ab0": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/7f30e09cc76496cef3eef2e49ac27be710f79e692abd3a6008cbe49ffd275ab0",
+    "0a941156abe57651ee2de82e54cc41e8f9a0d8dc1e118c4d374e271ffede0467": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/0a941156abe57651ee2de82e54cc41e8f9a0d8dc1e118c4d374e271ffede0467",
+    "31d2727117c6d7ac19cb973bc650798bf2bf6d5ba2d5c215edac9a726a8221ae": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/31d2727117c6d7ac19cb973bc650798bf2bf6d5ba2d5c215edac9a726a8221ae",
+    "f451e58b4df6bfd0b4031ea5d706179c87a8db403893cb9457354f28396dacac": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/f451e58b4df6bfd0b4031ea5d706179c87a8db403893cb9457354f28396dacac",
+    "bf0a3ec099f0891d23b97c6ae77e0399ddf94a46938370c7034025edf8a10fee": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/bf0a3ec099f0891d23b97c6ae77e0399ddf94a46938370c7034025edf8a10fee",
+    "8146982c509b58677baf72605bed85904278026660578cfc426296e86e7b4124": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/8146982c509b58677baf72605bed85904278026660578cfc426296e86e7b4124",
+    "542ef1ca9a1e3c71131d158bfcc90e1de15c33b79e53e267529b0510ce0e56f1": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/542ef1ca9a1e3c71131d158bfcc90e1de15c33b79e53e267529b0510ce0e56f1",
+    "7634aea1ecffe57c2cf60f941b36beb1d15630df646424e404ae57ec64ad93bc": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/7634aea1ecffe57c2cf60f941b36beb1d15630df646424e404ae57ec64ad93bc",
+    "966c2f14a9d11a75d8faa9ed24ef70bfdf7ba4dee932742941404c2716cf6978": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/966c2f14a9d11a75d8faa9ed24ef70bfdf7ba4dee932742941404c2716cf6978",
+    "8253b8b7ffb181f3e64708625767c980a79526cea7f0c7b9dceba6d138a55c3d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/8253b8b7ffb181f3e64708625767c980a79526cea7f0c7b9dceba6d138a55c3d",
+    "bc35b711ac92b359c17fea9156a03d7b6193c0c77d59ca5b77afc62acdcbdd48": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/bc35b711ac92b359c17fea9156a03d7b6193c0c77d59ca5b77afc62acdcbdd48",
+    "9a8e1eb0ee6bb074abafb4841c7299331d900d3e2ba2471c8a5d9d2eb5d821c9": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/9a8e1eb0ee6bb074abafb4841c7299331d900d3e2ba2471c8a5d9d2eb5d821c9",
+    "c9ec75b533384226824565b956097e02db890fd27539b6947bb73c58227f6a42": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/c9ec75b533384226824565b956097e02db890fd27539b6947bb73c58227f6a42",
+    "2a5a04a965b99197b26e0b0b51a583d05e40666e3eb7e0180b79f520dc714fd0": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/2a5a04a965b99197b26e0b0b51a583d05e40666e3eb7e0180b79f520dc714fd0",
+    "c0fb89d00f7dbfc8130fe24d0f2b393411ccf163ba62d9bcdb7d50a27b3e43b9": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/c0fb89d00f7dbfc8130fe24d0f2b393411ccf163ba62d9bcdb7d50a27b3e43b9",
+    "49b525268f1cda9ebdd984d1e7a724ef982b7f835fa40c6d9c1eac79c03f29dd": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/49b525268f1cda9ebdd984d1e7a724ef982b7f835fa40c6d9c1eac79c03f29dd",
+    "5082cfab7a3896c65d6b920a2604cb820401c28261e885bff87b72639b497e6e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/5082cfab7a3896c65d6b920a2604cb820401c28261e885bff87b72639b497e6e",
+    "52263d3dc0795edd1dabc6393417fc6d15e7f144edd32e22d5b2c39ec4d76648": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/52263d3dc0795edd1dabc6393417fc6d15e7f144edd32e22d5b2c39ec4d76648",
+    "2ed8d3bd82eb1e40385b4d577c1b4d461173cd0445056c1ff2180fe553bf4ab2": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/2ed8d3bd82eb1e40385b4d577c1b4d461173cd0445056c1ff2180fe553bf4ab2",
+    "51eead22327f6f46cf11d760e7a3f5a34341d4089f0f5681bc2e3482883eaf4d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/51eead22327f6f46cf11d760e7a3f5a34341d4089f0f5681bc2e3482883eaf4d",
+    "d4442901d43aee9d289564cee59fa28d7b616e522b6dfc8b1c3df914381d3e9a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/d4442901d43aee9d289564cee59fa28d7b616e522b6dfc8b1c3df914381d3e9a",
+    "62e7aeaf29594249fd9f572a3991f65cfb399e301b64b0497aa13a026726dd1d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/62e7aeaf29594249fd9f572a3991f65cfb399e301b64b0497aa13a026726dd1d",
+    "d8c129be2396cb2d1e63a5d356f79adadfb82b7376906172957e71b07028e141": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/d8c129be2396cb2d1e63a5d356f79adadfb82b7376906172957e71b07028e141",
+    "d53877f277aaed9731c8b9f955aa1ad98f2b4d4de6a4a21f90e6483ee3f7c6be": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/d53877f277aaed9731c8b9f955aa1ad98f2b4d4de6a4a21f90e6483ee3f7c6be",
+    "662a57aaf638c27a228f1e75fbd4309afcd997e736dc6b3d3ecb581eac6a491a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/662a57aaf638c27a228f1e75fbd4309afcd997e736dc6b3d3ecb581eac6a491a",
+    "2e154abda11d93bd18028fae316b3b26b4dba954f9b6d4b2bf3c8393384ece1b": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/2e154abda11d93bd18028fae316b3b26b4dba954f9b6d4b2bf3c8393384ece1b",
+    "208ae0b88a1cdeeb116234778f415de2f330f85300c121df9ffe521f74202a93": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/208ae0b88a1cdeeb116234778f415de2f330f85300c121df9ffe521f74202a93",
+    "a0e1dbb79e658387fefc47c057947319f1951f56bc78fd0a9472cd32850b115f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/a0e1dbb79e658387fefc47c057947319f1951f56bc78fd0a9472cd32850b115f",
+    "4599e0202cf2597a3266e8a31a1b8c961b32f588347b8422c618bde7b26e4d41": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/4599e0202cf2597a3266e8a31a1b8c961b32f588347b8422c618bde7b26e4d41",
+    "5682773b5dda194f667f64e5de20ad9fa287555c9e9f3d2e4bc0b6a1f1dccf50": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/5682773b5dda194f667f64e5de20ad9fa287555c9e9f3d2e4bc0b6a1f1dccf50",
+    "99af00ac76e91bc8066072ae285efd9eec0a2874f379d66569301aec4d95603c": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/99af00ac76e91bc8066072ae285efd9eec0a2874f379d66569301aec4d95603c",
+    "40279037984e1ded918080be35928e6d1ba420e4194d25bf5c654d13efd1c9d2": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/40279037984e1ded918080be35928e6d1ba420e4194d25bf5c654d13efd1c9d2",
+    "46d7f82d84ca37efef674e03d3a202232ff2f0eff1306abfee035c823f28107a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/46d7f82d84ca37efef674e03d3a202232ff2f0eff1306abfee035c823f28107a",
+    "0f26c41a5a2b69301e6106e95d2d1d1ef8d65455a1d2d0fdf3e706e027ca0b59": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/0f26c41a5a2b69301e6106e95d2d1d1ef8d65455a1d2d0fdf3e706e027ca0b59",
+    "0ce6ca47d5732812a039682819eddc0ef36dc0ddb7afc97e8bf3b32a60f78177": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/0ce6ca47d5732812a039682819eddc0ef36dc0ddb7afc97e8bf3b32a60f78177",
+    "28073904d6a8a845ad872b0a8075a63c0a404d35917b19254e92302656149934": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/28073904d6a8a845ad872b0a8075a63c0a404d35917b19254e92302656149934",
+    "4903e04c1640b933e1700204cdf99ca3881ff46c96111ee3010d42e64f9f61d4": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/4903e04c1640b933e1700204cdf99ca3881ff46c96111ee3010d42e64f9f61d4",
+    "d7a3f6ad6ae96f93c02568de1cac3dc6f0c9d0fc34fd4ef311d6d60615d78cdc": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/d7a3f6ad6ae96f93c02568de1cac3dc6f0c9d0fc34fd4ef311d6d60615d78cdc",
+    "bafbe96717984c13cbbfaff86d2bcbbf6b34f2db9dd4ec682b9a5875490822c6": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/bafbe96717984c13cbbfaff86d2bcbbf6b34f2db9dd4ec682b9a5875490822c6",
+    "e50f3cf1bd19431fb49cb8d450d7180dcb0ac68c97f0eeaae5556cd50e207317": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e50f3cf1bd19431fb49cb8d450d7180dcb0ac68c97f0eeaae5556cd50e207317",
+    "1640aac7dcaddcabed3844a8d25f5fb367d79d19a7a56fc0f63d7816c2727d9e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/1640aac7dcaddcabed3844a8d25f5fb367d79d19a7a56fc0f63d7816c2727d9e",
+    "112a76e6896ebbb4f0893bf8e22ea2196a58b7bce130893098d74696f69f0d53": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/112a76e6896ebbb4f0893bf8e22ea2196a58b7bce130893098d74696f69f0d53",
+    "86a0c51e45b8fb4358555e3d2a01ef7b61a1d8ebd145082227696c1b87054f81": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/86a0c51e45b8fb4358555e3d2a01ef7b61a1d8ebd145082227696c1b87054f81",
+    "f73aa2d71c5e86b6d077878684ecdb47e205462107e8de4e60f96e7cb6fb14d9": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/f73aa2d71c5e86b6d077878684ecdb47e205462107e8de4e60f96e7cb6fb14d9",
+    "7c74885585ad47743fd890d3cf58b7b4a0589099c3ba31b4f1753a63f13e3242": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/7c74885585ad47743fd890d3cf58b7b4a0589099c3ba31b4f1753a63f13e3242",
+    "c8de629232415cc082e47a19f4039a067cad2ed1ebad66295aa3d57538b533ea": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/c8de629232415cc082e47a19f4039a067cad2ed1ebad66295aa3d57538b533ea",
+    "da67d6324a603664762d30b989bc979ddbda9265a2ce0eb5fd7c72c737c6c8e0": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/da67d6324a603664762d30b989bc979ddbda9265a2ce0eb5fd7c72c737c6c8e0",
+    "80869ae973a0544eb8fe011f4cf0b83f217ffce6683ce30ad67ddb8b59830f74": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/80869ae973a0544eb8fe011f4cf0b83f217ffce6683ce30ad67ddb8b59830f74",
+    "db4978a4c478c120058b4ef96fe062c9d67f4bf05dcc05a2f5eaad80b61ef3e7": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/db4978a4c478c120058b4ef96fe062c9d67f4bf05dcc05a2f5eaad80b61ef3e7",
+    "2741052c816b376624c1388ace8eea044ff8f639a402ebc5b1b6c31e9e055e7e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/2741052c816b376624c1388ace8eea044ff8f639a402ebc5b1b6c31e9e055e7e",
+    "23e640e27c5a0c73d6aa030704bc44469a6856101afb59c4d51a0280477eb770": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/23e640e27c5a0c73d6aa030704bc44469a6856101afb59c4d51a0280477eb770",
+    "8d5a8eefbe3f6ac1711f01f9fb14fcfc92f46ec5fa9925db6eb5118f2f8df07d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/8d5a8eefbe3f6ac1711f01f9fb14fcfc92f46ec5fa9925db6eb5118f2f8df07d",
+    "0bf5978ecc7d1192894861f369416e8a745c6e74fcdb77999a8d6dab38a96ba1": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/0bf5978ecc7d1192894861f369416e8a745c6e74fcdb77999a8d6dab38a96ba1",
+    "1b4bb34f9a850102f7205433664bc477d27c5941f4342a2eac0d50ab62031f56": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/1b4bb34f9a850102f7205433664bc477d27c5941f4342a2eac0d50ab62031f56",
+    "696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61",
+    "b3ab4018c85cadbf56c2426b1cec65e69145ad57b46773ef8053113888ab2edd": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/b3ab4018c85cadbf56c2426b1cec65e69145ad57b46773ef8053113888ab2edd",
+    "9110af950b2e132f42158fd66f8657d6ba602a3adef28c330a6f81687f147be7": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/9110af950b2e132f42158fd66f8657d6ba602a3adef28c330a6f81687f147be7",
+    "269febfe310d3cbf94676995d35f985b33edebaa3ae6a5389e712c6eed71a398": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/269febfe310d3cbf94676995d35f985b33edebaa3ae6a5389e712c6eed71a398",
+    "899ad718a7a50b048aaecea7cfcf4923bfdff45d8f257086df13401f76958d9b": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/899ad718a7a50b048aaecea7cfcf4923bfdff45d8f257086df13401f76958d9b",
+    "87a4847eade1de49f6aac782a74b9929acbdb3c0f8b36d7750474215f1880479": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/87a4847eade1de49f6aac782a74b9929acbdb3c0f8b36d7750474215f1880479",
+    "64c123d06925c94979acc4c1a2500d8448b78fce47c290600ba8217c9785e9a7": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/64c123d06925c94979acc4c1a2500d8448b78fce47c290600ba8217c9785e9a7",
+    "625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052",
+    "cae65787f61514bec6f012f44546e68b19e39d8854a9ab52af813370d44b272a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/cae65787f61514bec6f012f44546e68b19e39d8854a9ab52af813370d44b272a",
+    "cf85b19a92a8276f8baca0db9bbcd60735bad50768deb303d310e84d5f4fdd11": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/cf85b19a92a8276f8baca0db9bbcd60735bad50768deb303d310e84d5f4fdd11",
+    "e7a5e2082ec83ae357327a85fbc66228db527a013f0550d12027cccd96aa6192": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e7a5e2082ec83ae357327a85fbc66228db527a013f0550d12027cccd96aa6192",
+    "11055e1101c73f4a7dc9d9f964a7dfa15e8c453c3154ec27aeb939ac29da6db0": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/11055e1101c73f4a7dc9d9f964a7dfa15e8c453c3154ec27aeb939ac29da6db0",
+    "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+    "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+    "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30",
+    "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2",
+    "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92",
+    "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed",
+    "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+    "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492",
+    "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c",
+    "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824",
+    "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e",
+    "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662",
+    "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
+    "64ddabcb2bc77022bf3766cc4ba7d6398a98f181efac120c746bc74387b70604": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/64ddabcb2bc77022bf3766cc4ba7d6398a98f181efac120c746bc74387b70604",
+    "778d96b90e735c2b31ece3c2716a252197bdb8ddd4d71521a507a1a75f365a8d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/778d96b90e735c2b31ece3c2716a252197bdb8ddd4d71521a507a1a75f365a8d"
+  },
+  "assetPartSize": 1073741824
+}
