@@ -2,8 +2,8 @@
   "games": [
     {
       "id": "dusk",
-      "title": "\uD574 \uC9C0\uAE30 \uC804",
-      "summary": "\uD3D0\uD5C8\uAC00 \uB41C \uB9C8\uC744\uACFC \uC2DC\uC7A5\uC5D0\uC11C \uBB3C\uC790\uB97C \uCC3E\uACE0, \uC880\uBE44\uB97C \uD53C\uD574 \uC815\uBE44\uC18C \uC9C0\uD558 \uC178\uD130\uB85C \uB3CC\uC544\uC624\uB294 \uC0DD\uC874 \uAC8C\uC784.",
+      "title": "해 지기 전",
+      "summary": "폐허가 된 마을과 시장에서 물자를 찾고, 좀비를 피해 정비소 지하 셸터로 돌아오는 생존 게임.",
       "accent": "#E0844A",
       "engine": "unreal",
       "hasHero": true,
@@ -19,37 +19,42 @@
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-07T06:01:04.25782+00:00",
-          "notes": "\uD574 \uC9C0\uAE30 \uC804 Unreal Windows 64\uBE44\uD2B8 \uCCAB \uACF5\uAC1C \uBE4C\uB4DC.\r\n\uC815\uBE44\uC18C \uC9C0\uD558 \uC178\uD130\uC5D0\uC11C \uB9C8\uC744\uB85C \uCD9C\uC815\uD558\uACE0 \uD558\uC218\uAD6C\uB97C \uD574\uAE08\uD574 \uC2DC\uC7A5\uC744 \uD0D0\uD5D8\uD558\uC138\uC694.\r\n\uC178\uD130\uC5D0\uC11C \uC2DC\uC7A5\uAE4C\uC9C0 \uC655\uBCF5 \uACBD\uB85C\uC640 \uB9C8\uC744 \uCD9C\uAD6C\uB97C \uD655\uC778\uD588\uC2B5\uB2C8\uB2E4."
+          "notes": "해 지기 전 Unreal Windows 64비트 첫 공개 빌드.\r\n정비소 지하 셸터에서 마을로 출정하고 하수구를 해금해 시장을 탐험하세요.\r\n셸터에서 시장까지 왕복 경로와 마을 출구를 확인했습니다."
         }
       ]
     },
     {
       "id": "a-hero-rolls-in",
-      "title": "\uAD74\uB7EC\uB4E4\uC5B4\uC628 \uC6A9\uC0AC",
-      "summary": "\uC8FC\uC0AC\uC704\uB97C \uAD74\uB824 \uC6A9\uC0AC\uB97C \uBAA8\uC73C\uACE0, \uB9C8\uC744\uC744 \uD0A4\uC6CC \uC800\uC8FC\uBC1B\uC740 \uD0D1\uC744 \uC624\uB974\uB294 \uC624\uD1A0\uBC30\uD2C0\uB7EC.",
+      "title": "굴러들어온 용사",
+      "summary": "주사위를 굴려 용사를 모으고, 마을을 키워 저주받은 탑을 오르는 오토배틀러.",
       "accent": "#E1AB57",
       "engine": "unity",
       "hasHero": true,
       "hasThumb": true,
       "latest": {
-        "version": "3.0.3",
-        "publishedAt": "2026-12-07T06:07:53.5577479+00:00",
-        "totalSize": 658017343,
+        "version": "3.0.4",
+        "publishedAt": "2026-12-07T06:18:41.6797745+00:00",
+        "totalSize": 657988863,
         "fileCount": 166,
         "executable": "TowerVillageExpedition.exe"
       },
       "history": [
         {
+          "version": "3.0.4",
+          "publishedAt": "2026-12-07T06:18:41.6797745+00:00",
+          "notes": "게임 업데이트는 게임 작업실 런처에서 할 수 있습니다.\r\n게임 내 패치노트는 인터넷 연결 없이 볼 수 있습니다."
+        },
+        {
           "version": "3.0.3",
           "publishedAt": "2026-12-07T06:07:53.5577479+00:00",
-          "notes": "\uAC8C\uC784 \uC791\uC5C5\uC2E4 \uB7F0\uCC98\uC5D0\uC11C \uAD74\uB7EC\uB4E4\uC5B4\uC628 \uC6A9\uC0AC\uB97C \uC124\uCE58\uD558\uACE0 \uC5C5\uB370\uC774\uD2B8\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.\r\n\uBB34\uD55C\u00B7\uC870\uCEE4\u00B7\uCC3D\uC870\u00B7\uC30D\uC131\uC740 \uCE35\uB9C8\uB2E4 \uCCAB \uAD74\uB9BC\uC5D0\uB9CC \uD2B9\uC218 \uB2A5\uB825\uC774 \uCF1C\uC9D1\uB2C8\uB2E4. \uAC19\uC740 \uCE35\uC758 \uB2E4\uC74C \uAD74\uB9BC\uC5D0\uC11C\uB294 \uAE30\uBCF8 \uC8FC\uC0AC\uC704\uCC98\uB7FC \uC22B\uC790\uB9CC \uC149\uB2C8\uB2E4.\r\n\uC2DC\uAC04 \uC8FC\uC0AC\uC704\uB85C \uADF8 \uCCAB \uAD74\uB9BC\uC744 \uB418\uB3CC\uB9AC\uBA74 \uB2E4\uC2DC \uC4F8 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+          "notes": "게임 작업실 런처에서 굴러들어온 용사를 설치하고 업데이트할 수 있습니다.\r\n무한·조커·창조·쌍성은 층마다 첫 굴림에만 특수 능력이 켜집니다. 같은 층의 다음 굴림에서는 기본 주사위처럼 숫자만 셉니다.\r\n시간 주사위로 그 첫 굴림을 되돌리면 다시 쓸 수 있습니다."
         }
       ]
     },
     {
       "id": "guild",
-      "title": "\uC6D0\uC815 \uAE38\uB4DC",
-      "summary": "\uBAA8\uD5D8\uAC00\uB97C \uBAA8\uC544 \uBD80\uB300\uB97C \uAFB8\uB9AC\uACE0 \uB358\uC804\uC5D0 \uD30C\uACAC\uD558\uB294 \uAE38\uB4DC \uC6B4\uC601 \uAC8C\uC784\uC785\uB2C8\uB2E4.",
+      "title": "원정 길드",
+      "summary": "모험가를 모아 부대를 꾸리고 던전에 파견하는 길드 운영 게임입니다.",
       "accent": "#8F592F",
       "engine": "unity",
       "hasHero": true,
@@ -65,7 +70,7 @@
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-07T06:05:05.4076807+00:00",
-          "notes": "\uC6D0\uC815 \uAE38\uB4DC \uCCAB Windows \uACF5\uAC1C \uBC84\uC804\uC785\uB2C8\uB2E4.\n\n- \uBAA8\uD5D8\uAC00\uB97C \uC601\uC785\uD558\uACE0 \uBD80\uB300\uB97C \uD3B8\uC131\uD574 \uB358\uC804\uC73C\uB85C \uBCF4\uB0C5\uB2C8\uB2E4.\n- \uBD80\uB300\uB294 \uB358\uC804\uC744 \uD0D0\uD5D8\uD558\uACE0, \uD50C\uB808\uC774\uC5B4\uB294 \uC804\uD22C\uC640 \uD604\uC7A5 \uC0AC\uAC74\uC5D0 \uAC1C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.\n- \uADC0\uD658 \uBCF4\uACE0\uC5D0\uC11C \uC804\uB9AC\uD488\uACFC \uB300\uC6D0 \uC131\uC7A5\uC744 \uD655\uC778\uD569\uB2C8\uB2E4.\n- \uC885\uC774\uACB0\uC744 \uC785\uD78C 118\uC885\uC758 \uBAA8\uD5D8\uAC00\uB97C \uD68C\uAD00, \uBA85\uBD80, \uC804\uD22C\uC5D0\uC11C \uBCFC \uC218 \uC788\uC2B5\uB2C8\uB2E4.\n- \uBC14\uD0D5\uD654\uBA74 \uBAA8\uB4DC\uC5D0\uC11C \uC790\uB3D9 \uC6D0\uC815\uACFC \uADC0\uD658\uC744 \uC9C0\uCF1C\uBCFC \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+          "notes": "원정 길드 첫 Windows 공개 버전입니다.\n\n- 모험가를 영입하고 부대를 편성해 던전으로 보냅니다.\n- 부대는 던전을 탐험하고, 플레이어는 전투와 현장 사건에 개입할 수 있습니다.\n- 귀환 보고에서 전리품과 대원 성장을 확인합니다.\n- 종이결을 입힌 118종의 모험가를 회관, 명부, 전투에서 볼 수 있습니다.\n- 바탕화면 모드에서 자동 원정과 귀환을 지켜볼 수 있습니다."
         }
       ]
     }
@@ -75,7 +80,7 @@
     "publishedAt": "2026-12-07T06:12:25.0469838+00:00",
     "size": 61752130,
     "sha256": "e2598ed41d225382ed14edaea30269447e3723fd2d2ad23ce35fe7bed9dac284",
-    "notes": "exe \uD558\uB098\uB85C \uBC30\uD3EC\uD569\uB2C8\uB2E4. \uCD08\uB300 \uCF54\uB4DC \uC5C6\uC774 \uBC14\uB85C \uAC8C\uC784 \uBAA9\uB85D\uC774 \uC5F4\uB9BD\uB2C8\uB2E4.",
+    "notes": "exe 하나로 배포합니다. 초대 코드 없이 바로 게임 목록이 열립니다.",
     "downloadUrl": "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.0/GameWorkshop.exe",
     "pageUrl": "https://jooyoung112233.github.io/game-workshop/"
   }
