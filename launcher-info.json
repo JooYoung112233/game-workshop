@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.3",
-    "publishedAt":  "2026-12-07T14:31:50.3653998+00:00",
-    "size":  61921238,
-    "sha256":  "33867d9cee1d617f8c53d75863bc659cbe3d2cebaae3e6849a5ad58907463134",
-    "notes":  "설치 위치 설정(기본 C:\\GameWorkshop), 런처 아이콘",
-    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.3/GameWorkshop.exe"
+    "version":  "0.3.4",
+    "publishedAt":  "2026-12-07T15:15:03.3542457+00:00",
+    "size":  61923431,
+    "sha256":  "313aa040f234068a11652ec9c80812dde0bfc6e92a6b04cb06f72b5043519a83",
+    "notes":  "강제 업데이트 지원",
+    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.3.4/GameWorkshop.exe"
 }
