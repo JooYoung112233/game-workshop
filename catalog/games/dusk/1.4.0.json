@@ -1,0 +1,223 @@
+{
+  "gameId": "dusk",
+  "version": "1.4.0",
+  "executable": "before.exe",
+  "arguments": "",
+  "notes": "\uD654\uBA74\uC774 \uB9CC\uD654 \uAC19\uC740 \uADF8\uB9BC\uCCB4\uB85C \uBC14\uB00C\uC5C8\uC2B5\uB2C8\uB2E4. \uC778\uBB3C\uC5D0\uB294 \uC724\uACFD\uC120\uACFC \uB610\uB837\uD55C \uBA85\uC554\uC774, \uC0AC\uBB3C\uACFC \uBC30\uACBD\uC5D0\uB294 \uAC00\uC7A5\uC790\uB9AC \uC120\uC774 \uB4E4\uC5B4\uAC11\uB2C8\uB2E4.\n\uC5B4\uB450\uC6B4 \uACF3\uC5D0\uC11C\uB3C4 \uC778\uBB3C\uC758 \uC724\uACFD\uC774 \uBC1D\uC740 \uC120\uC73C\uB85C \uBCF4\uC785\uB2C8\uB2E4.\n\uB9C8\uC744, \uC2DC\uC7A5, \uC178\uD130 \uBAA8\uB450\uC5D0 \uC801\uC6A9\uB429\uB2C8\uB2E4.",
+  "publishedAt": "2026-12-08T17:08:37.4930074+00:00",
+  "files": [
+    {
+      "path": "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
+      "size": 2243256,
+      "sha256": "504994f2347a270d536544176a1499b672e32f3036c0925db0eba667f9c2e2c7"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/MsQuic/v220/win64/msquic.dll",
+      "size": 2557648,
+      "sha256": "22e104a400b95cfa9f669e7ec80f4e7bb4647eb535b4a3974a41b40c39cf7c7f"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll",
+      "size": 5453160,
+      "sha256": "248a568317bd54a0e420218ffa3cbd742911d78b71de48264f2c69886a0d6869"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll",
+      "size": 70424,
+      "sha256": "9f0c4c20e2b20b56ff9454efa6fa61d5aeb32b57d0be87c7cf4a34194f58120f"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll",
+      "size": 1735448,
+      "sha256": "36719ad589955e0167389274397a6472cd64459e68fb0d56314db1cb136f8014"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll",
+      "size": 59160,
+      "sha256": "e2c1a90723a1d9ddf843b033309a388a7a5ae051cd235174f31230f40e1f8681"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll",
+      "size": 868720,
+      "sha256": "610be4c93193b5719014f56541e7c7c26b7eee6cde8d299222325b84bb0092fd"
+    },
+    {
+      "path": "Engine/Config/StagedBuild_before.ini",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Engine/Content/Renderer/TessellationTable.bin",
+      "size": 259568,
+      "sha256": "edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941"
+    },
+    {
+      "path": "Engine/Content/Slate/Cursor/invisible.cur",
+      "size": 326,
+      "sha256": "fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1"
+    },
+    {
+      "path": "Engine/Extras/Redist/en-us/UEPrereqSetup_x64.exe",
+      "size": 50542848,
+      "sha256": "d0ce78f1771cf3ae0b13f01c262c1c6fd3d673d673678d3ca7c0569a75963d27"
+    },
+    {
+      "path": "Engine/Plugins/NNE/NNERuntimeORT/Binaries/ThirdParty/Onnxruntime/Win64/onnxruntime.dll",
+      "size": 13573448,
+      "sha256": "7e90e089d2df40b1a83b11434d6df8f9d963f1d1d684f1c22645660ba3a55772"
+    },
+    {
+      "path": "Manifest_NonUFSFiles_Win64.txt",
+      "size": 2116,
+      "sha256": "03cc00afe3f58c8fcd49f4056f07c019016b70b7196e9b95d86c849b22c074a2"
+    },
+    {
+      "path": "Manifest_UFSFiles_Win64.txt",
+      "size": 943343,
+      "sha256": "3cb80220c14f380417bd1edf915a863328fc543f89a507c5efa41f23ace73c20"
+    },
+    {
+      "path": "before.exe",
+      "size": 168448,
+      "sha256": "2de287d5877d2a431f6996f7fe65639665ae5bef4d09e800200428ef4325f4a6"
+    },
+    {
+      "path": "before/Binaries/Win64/D3D12/D3D12Core.dll",
+      "size": 3355456,
+      "sha256": "b32ff10fe40c8d6384fa8cb4337db7ba95917c0547596986148dfe5fd306ca28"
+    },
+    {
+      "path": "before/Binaries/Win64/D3D12/d3d12SDKLayers.dll",
+      "size": 5794624,
+      "sha256": "2650209345c56777783a5cff7ebfd5450d73c643f45d4ddadfb5e46a5293feac"
+    },
+    {
+      "path": "before/Binaries/Win64/DML/DirectML.dll",
+      "size": 14042432,
+      "sha256": "e51e77794bf1dff3007a804de26fec2813413ea4ce14bf894cf52fa1b8863d0e"
+    },
+    {
+      "path": "before/Binaries/Win64/before-Win64-Shipping.exe",
+      "size": 148746752,
+      "sha256": "81812e80866c71ff0f2d77c63d720dbe58b1228a8a614a93c90156e23aac9e08"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_atomic-mt-x64.dll",
+      "size": 38680,
+      "sha256": "cf73a8e2e8c23f2c4f32c24dd1fe989b34e0ea98d86be894f176afc9793d64a1"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_chrono-mt-x64.dll",
+      "size": 56600,
+      "sha256": "c01e005151cc07bd401914716549b8aece73dac2d39d82b56421447b2fdfefff"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_filesystem-mt-x64.dll",
+      "size": 161560,
+      "sha256": "0b5a6f3855776356d7888596026a2a87f9c488e454ee3900126259586ede1180"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_iostreams-mt-x64.dll",
+      "size": 69912,
+      "sha256": "639e5f18dac1586b8c943ba8e5b6b277bc98d6414fd6c1267382645d87722f3b"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_program_options-mt-x64.dll",
+      "size": 372504,
+      "sha256": "0749cd456b538eaaf1ec88d0d4523c35247090feadbe13bf082de9f2fdc1883e"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_python311-mt-x64.dll",
+      "size": 213784,
+      "sha256": "eeb7c7a31c65f2cb7d11a807eaf74bc55282c479edc9719fd844d9f4a44f1934"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_regex-mt-x64.dll",
+      "size": 255768,
+      "sha256": "8c9c759c20e3859b74a0e3fa06fb2ebf38ed9ca85425410f041552722794a078"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_system-mt-x64.dll",
+      "size": 30992,
+      "sha256": "2672ae7a2e95c165c07d8ef6cc4540ba23711addb1d0b33ef9efba834be11f66"
+    },
+    {
+      "path": "before/Binaries/Win64/boost_thread-mt-x64.dll",
+      "size": 95512,
+      "sha256": "7652e87121fa20a1e1c118e9a2d3480f94db4fdb0694000b04ac5d14fb0d05c6"
+    },
+    {
+      "path": "before/Binaries/Win64/tbb.dll",
+      "size": 234768,
+      "sha256": "35863379302909cc4c6cc73c388a1d23bc7f5fa668e439dac2264327a4fc41d6"
+    },
+    {
+      "path": "before/Binaries/Win64/tbbmalloc.dll",
+      "size": 76560,
+      "sha256": "65fc3984517eed2b0758b4d6c6319e2da9dcf7dac1192b793ad04713ceca8fa5"
+    },
+    {
+      "path": "before/Content/Paks/before-Windows.pak",
+      "size": 12802250,
+      "sha256": "16a1e1d1bee1523c6b0284fcab33b21c18cc787ff03ee826c7bbaf0b0335c220"
+    },
+    {
+      "path": "before/Content/Paks/before-Windows.ucas",
+      "size": 717423632,
+      "sha256": "8a5a9ac5ecbbd943f84212df9d28466b46353ffb9a6d4e87efa1fcad86968fca"
+    },
+    {
+      "path": "before/Content/Paks/before-Windows.utoc",
+      "size": 879179,
+      "sha256": "8d45018f3a8197d68e1fc2ff8e873f8f1bbecdec0579a1a01a35387814246ab2"
+    },
+    {
+      "path": "before/Content/Paks/global.ucas",
+      "size": 2414064,
+      "sha256": "9f094613abd44475b682033a671b1e2620d7575eea844ff5ee87844e56423a7a"
+    },
+    {
+      "path": "before/Content/Paks/global.utoc",
+      "size": 638,
+      "sha256": "5004f61dd3324511a871cffd9787db3b98eece2bdb3b16d4175ca5a43afbb331"
+    }
+  ],
+  "assetUrls": {
+    "504994f2347a270d536544176a1499b672e32f3036c0925db0eba667f9c2e2c7": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-504994f2347a270d536544176a1499b672e32f3036c0925db0eba667f9c2e2c7",
+    "22e104a400b95cfa9f669e7ec80f4e7bb4647eb535b4a3974a41b40c39cf7c7f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-22e104a400b95cfa9f669e7ec80f4e7bb4647eb535b4a3974a41b40c39cf7c7f",
+    "248a568317bd54a0e420218ffa3cbd742911d78b71de48264f2c69886a0d6869": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-248a568317bd54a0e420218ffa3cbd742911d78b71de48264f2c69886a0d6869",
+    "9f0c4c20e2b20b56ff9454efa6fa61d5aeb32b57d0be87c7cf4a34194f58120f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-9f0c4c20e2b20b56ff9454efa6fa61d5aeb32b57d0be87c7cf4a34194f58120f",
+    "36719ad589955e0167389274397a6472cd64459e68fb0d56314db1cb136f8014": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-36719ad589955e0167389274397a6472cd64459e68fb0d56314db1cb136f8014",
+    "e2c1a90723a1d9ddf843b033309a388a7a5ae051cd235174f31230f40e1f8681": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-e2c1a90723a1d9ddf843b033309a388a7a5ae051cd235174f31230f40e1f8681",
+    "610be4c93193b5719014f56541e7c7c26b7eee6cde8d299222325b84bb0092fd": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-610be4c93193b5719014f56541e7c7c26b7eee6cde8d299222325b84bb0092fd",
+    "edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941",
+    "fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1",
+    "d0ce78f1771cf3ae0b13f01c262c1c6fd3d673d673678d3ca7c0569a75963d27": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-d0ce78f1771cf3ae0b13f01c262c1c6fd3d673d673678d3ca7c0569a75963d27",
+    "7e90e089d2df40b1a83b11434d6df8f9d963f1d1d684f1c22645660ba3a55772": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-7e90e089d2df40b1a83b11434d6df8f9d963f1d1d684f1c22645660ba3a55772",
+    "03cc00afe3f58c8fcd49f4056f07c019016b70b7196e9b95d86c849b22c074a2": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-03cc00afe3f58c8fcd49f4056f07c019016b70b7196e9b95d86c849b22c074a2",
+    "3cb80220c14f380417bd1edf915a863328fc543f89a507c5efa41f23ace73c20": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-3cb80220c14f380417bd1edf915a863328fc543f89a507c5efa41f23ace73c20",
+    "2de287d5877d2a431f6996f7fe65639665ae5bef4d09e800200428ef4325f4a6": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-2de287d5877d2a431f6996f7fe65639665ae5bef4d09e800200428ef4325f4a6",
+    "b32ff10fe40c8d6384fa8cb4337db7ba95917c0547596986148dfe5fd306ca28": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-b32ff10fe40c8d6384fa8cb4337db7ba95917c0547596986148dfe5fd306ca28",
+    "2650209345c56777783a5cff7ebfd5450d73c643f45d4ddadfb5e46a5293feac": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-2650209345c56777783a5cff7ebfd5450d73c643f45d4ddadfb5e46a5293feac",
+    "e51e77794bf1dff3007a804de26fec2813413ea4ce14bf894cf52fa1b8863d0e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-e51e77794bf1dff3007a804de26fec2813413ea4ce14bf894cf52fa1b8863d0e",
+    "81812e80866c71ff0f2d77c63d720dbe58b1228a8a614a93c90156e23aac9e08": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-81812e80866c71ff0f2d77c63d720dbe58b1228a8a614a93c90156e23aac9e08",
+    "cf73a8e2e8c23f2c4f32c24dd1fe989b34e0ea98d86be894f176afc9793d64a1": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-cf73a8e2e8c23f2c4f32c24dd1fe989b34e0ea98d86be894f176afc9793d64a1",
+    "c01e005151cc07bd401914716549b8aece73dac2d39d82b56421447b2fdfefff": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-c01e005151cc07bd401914716549b8aece73dac2d39d82b56421447b2fdfefff",
+    "0b5a6f3855776356d7888596026a2a87f9c488e454ee3900126259586ede1180": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-0b5a6f3855776356d7888596026a2a87f9c488e454ee3900126259586ede1180",
+    "639e5f18dac1586b8c943ba8e5b6b277bc98d6414fd6c1267382645d87722f3b": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-639e5f18dac1586b8c943ba8e5b6b277bc98d6414fd6c1267382645d87722f3b",
+    "0749cd456b538eaaf1ec88d0d4523c35247090feadbe13bf082de9f2fdc1883e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-0749cd456b538eaaf1ec88d0d4523c35247090feadbe13bf082de9f2fdc1883e",
+    "eeb7c7a31c65f2cb7d11a807eaf74bc55282c479edc9719fd844d9f4a44f1934": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-eeb7c7a31c65f2cb7d11a807eaf74bc55282c479edc9719fd844d9f4a44f1934",
+    "8c9c759c20e3859b74a0e3fa06fb2ebf38ed9ca85425410f041552722794a078": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-8c9c759c20e3859b74a0e3fa06fb2ebf38ed9ca85425410f041552722794a078",
+    "2672ae7a2e95c165c07d8ef6cc4540ba23711addb1d0b33ef9efba834be11f66": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-2672ae7a2e95c165c07d8ef6cc4540ba23711addb1d0b33ef9efba834be11f66",
+    "7652e87121fa20a1e1c118e9a2d3480f94db4fdb0694000b04ac5d14fb0d05c6": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-7652e87121fa20a1e1c118e9a2d3480f94db4fdb0694000b04ac5d14fb0d05c6",
+    "35863379302909cc4c6cc73c388a1d23bc7f5fa668e439dac2264327a4fc41d6": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-35863379302909cc4c6cc73c388a1d23bc7f5fa668e439dac2264327a4fc41d6",
+    "65fc3984517eed2b0758b4d6c6319e2da9dcf7dac1192b793ad04713ceca8fa5": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-65fc3984517eed2b0758b4d6c6319e2da9dcf7dac1192b793ad04713ceca8fa5",
+    "16a1e1d1bee1523c6b0284fcab33b21c18cc787ff03ee826c7bbaf0b0335c220": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-16a1e1d1bee1523c6b0284fcab33b21c18cc787ff03ee826c7bbaf0b0335c220",
+    "8a5a9ac5ecbbd943f84212df9d28466b46353ffb9a6d4e87efa1fcad86968fca": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-8a5a9ac5ecbbd943f84212df9d28466b46353ffb9a6d4e87efa1fcad86968fca",
+    "8d45018f3a8197d68e1fc2ff8e873f8f1bbecdec0579a1a01a35387814246ab2": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-8d45018f3a8197d68e1fc2ff8e873f8f1bbecdec0579a1a01a35387814246ab2",
+    "9f094613abd44475b682033a671b1e2620d7575eea844ff5ee87844e56423a7a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-9f094613abd44475b682033a671b1e2620d7575eea844ff5ee87844e56423a7a",
+    "5004f61dd3324511a871cffd9787db3b98eece2bdb3b16d4175ca5a43afbb331": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-dusk/e-5004f61dd3324511a871cffd9787db3b98eece2bdb3b16d4175ca5a43afbb331"
+  },
+  "assetPartSize": 1073741824,
+  "encrypted": true
+}
