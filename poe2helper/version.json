@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.0",
-    "url":  "https://github.com/JooYoung112233/game-workshop/releases/download/poe2helper-1.4.0/PoE2Helper-1.4.0.zip",
-    "sha256":  "9104c8df06976b3490feb5ea257b6ea71239e401b53061380ac0eec96ae6c52b",
-    "size":  137827391,
-    "notes":  "업데이트를 도우미가 직접 해요: 켤 때 새 버전이 있으면 설치할지 물어보고, \u0027예\u0027를 누르면 받아서 바꾼 뒤 다시 켜요\n쓰는 중에 새 버전이 나오면 알림, 작업 표시줄 아이콘 → \u0027새 버전 설치하기\u0027로 바로 설치\n설정과 저장한 장비는 업데이트해도 그대로예요",
-    "publishedAt":  "2026-12-17T15:53:55.9757569Z"
+    "version":  "1.4.1",
+    "url":  "https://github.com/JooYoung112233/game-workshop/releases/download/poe2helper-1.4.1/PoE2Helper-1.4.1.zip",
+    "sha256":  "9faaa61d551c7ce46b65eb0e4837f9de309228701120369f49b010f30c98bf55",
+    "size":  137840505,
+    "notes":  "내 장비 탭을 처음 열 때 10초 넘게 걸리던 문제 해결 (켜고 처음 F2도 빨라졌어요)\n업데이트 문구를 \u0027설치\u0027 대신 \u0027받기\u0027로 (설치 과정 없이 압축 풀고 실행하는 프로그램이에요)",
+    "publishedAt":  "2026-12-17T16:06:44.1549911Z"
 }
