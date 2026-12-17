@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.1",
-    "url":  "https://github.com/JooYoung112233/game-workshop/releases/download/poe2helper-1.4.1/PoE2Helper-1.4.1.zip",
-    "sha256":  "9faaa61d551c7ce46b65eb0e4837f9de309228701120369f49b010f30c98bf55",
-    "size":  137840505,
-    "notes":  "내 장비 탭을 처음 열 때 10초 넘게 걸리던 문제 해결 (켜고 처음 F2도 빨라졌어요)\n업데이트 문구를 \u0027설치\u0027 대신 \u0027받기\u0027로 (설치 과정 없이 압축 풀고 실행하는 프로그램이에요)",
-    "publishedAt":  "2026-12-17T16:06:44.1549911Z"
+    "version":  "1.4.2",
+    "url":  "https://github.com/JooYoung112233/game-workshop/releases/download/poe2helper-1.4.2/PoE2Helper-1.4.2.zip",
+    "sha256":  "b37e34fc7bbac6071d87779ba95cf179e0908eef260ee310c971fd64eefe3494",
+    "size":  137886371,
+    "notes":  "F2 카드에 제작·도박 순서 안내: 싸고 안전한 것부터, 다 찬 희귀는 쓰레기 쪽만 말소의 징조 + 카오스 오브, 좋은 옵션이 지워질 확률 표시\n거래소 시세를 단계별로: 등록한 빌드가 원하는 옵션 → 유효 옵션 전체 → 넓게 (F2 누를 때마다)\n레벨링 중 장비가 버거워 보이면 오버레이로 한 번 알림 (저항·무기 DPS·오래된 방어구)\n빌드 계획의 부위별 룬 추천, 품질 20%일 때 방어도·회피 숫자 표시\nF3로 저장한 장비에 F2를 눌러도 판정·제작 안내가 그대로 나와요\n새 버전을 다른 폴더에서 실행하면 예전 도우미를 끄고 바로 바뀌어요",
+    "publishedAt":  "2026-12-17T16:33:39.2794047Z"
 }
