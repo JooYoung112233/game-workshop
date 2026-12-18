@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.8",
-    "url":  "https://github.com/JooYoung112233/game-workshop/releases/download/poe2helper-1.4.8/PoE2Helper-1.4.8.zip",
-    "sha256":  "3aa7c92308e0ca9fcb7041bc3c34ac64ad761beca7688ab6ee7d6005eace36f3",
-    "size":  138087856,
-    "notes":  "새 버전이 나오면 도우미 창 맨 위에 바뀐 점과 \u0027지금 업데이트\u0027 버튼이 떠요 — 누르면 바로 받아서 바꾸고 다시 켜져요\r\n\u0027나중에\u0027를 눌러도 다음에 켤 때 다시 보여 줘요, 창을 닫아 두거나 게임 중이면 알림이 한 번 떠요",
-    "publishedAt":  "2026-12-18T03:33:25.3063518Z"
+    "version":  "1.4.9",
+    "url":  "https://github.com/JooYoung112233/game-workshop/releases/download/poe2helper-1.4.9/PoE2Helper-1.4.9.zip",
+    "sha256":  "ebd25c941cb91ebe43060d91b41a254894eabc2aca04589e4e83905c2f3489f4",
+    "size":  138078081,
+    "notes":  "게임과 같이 켜기: 설정 → 화면 → \u0027게임과 같이\u0027를 켜면 PoE2를 켤 때 도우미도 같이 켜져요\r\n대기 프로그램은 게임이 켜졌는지만 봐요 (메모리 몇 MB, 처리기 거의 안 씀)",
+    "publishedAt":  "2026-12-18T03:37:40.2812724Z"
 }
