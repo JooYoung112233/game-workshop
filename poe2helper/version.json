@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.7",
-    "url":  "https://github.com/JooYoung112233/game-workshop/releases/download/poe2helper-1.4.7/PoE2Helper-1.4.7.zip",
-    "sha256":  "6ed9aecf208fd4d1506e67f9331a120e408aa19ff2101091f93ca295f8e8d742",
-    "size":  138066203,
-    "notes":  "경로석 F2: 옵션을 한 줄에 하나씩, 위험한 것부터 보여 줘요 (빠지던 옵션·서판 칸 수도 고쳤어요)\r\n경로석 옵션을 누르면 내 표시(위험 → 무시 → 자동), 빌드별로 저장돼요\r\n설정에 경로석 보상 목표(희귀도·무리·경로석 %) — 넘으면 ★, 다 넘으면 \"목표 달성\"\r\n지도에 들어가면 할 일(무엇을 하면 끝나는지)도 알려 줘요, 환영(거울)·탐험·심연·시련 등 콘텐츠 공략 알림\r\n공략·안내 탭: 이번 시즌 / 지도·아틀라스(어디부터 뚫을지, 아틀라스 패시브 추천, 콘텐츠 공략) / 게임 안내(시스템 78가지)",
-    "publishedAt":  "2026-12-17T18:55:40.7292755Z"
+    "version":  "1.4.8",
+    "url":  "https://github.com/JooYoung112233/game-workshop/releases/download/poe2helper-1.4.8/PoE2Helper-1.4.8.zip",
+    "sha256":  "3aa7c92308e0ca9fcb7041bc3c34ac64ad761beca7688ab6ee7d6005eace36f3",
+    "size":  138087856,
+    "notes":  "새 버전이 나오면 도우미 창 맨 위에 바뀐 점과 \u0027지금 업데이트\u0027 버튼이 떠요 — 누르면 바로 받아서 바꾸고 다시 켜져요\r\n\u0027나중에\u0027를 눌러도 다음에 켤 때 다시 보여 줘요, 창을 닫아 두거나 게임 중이면 알림이 한 번 떠요",
+    "publishedAt":  "2026-12-18T03:33:25.3063518Z"
 }
