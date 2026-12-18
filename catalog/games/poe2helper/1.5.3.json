@@ -1,11 +1,21 @@
 {
   "gameId": "poe2helper",
-  "version": "1.4.2",
+  "version": "1.5.3",
   "executable": "PoE2Helper.exe",
   "arguments": "",
-  "notes": "F2 \uCE74\uB4DC\uC5D0 \uC81C\uC791\u00B7\uB3C4\uBC15 \uC21C\uC11C \uC548\uB0B4: \uC2F8\uACE0 \uC548\uC804\uD55C \uAC83\uBD80\uD130, \uB2E4 \uCC2C \uD76C\uADC0\uB294 \uC4F0\uB808\uAE30 \uCABD\uB9CC \uB9D0\uC18C\uC758 \uC9D5\uC870 \u002B \uCE74\uC624\uC2A4 \uC624\uBE0C, \uC88B\uC740 \uC635\uC158\uC774 \uC9C0\uC6CC\uC9C8 \uD655\uB960 \uD45C\uC2DC\n\uAC70\uB798\uC18C \uC2DC\uC138\uB97C \uB2E8\uACC4\uBCC4\uB85C: \uB4F1\uB85D\uD55C \uBE4C\uB4DC\uAC00 \uC6D0\uD558\uB294 \uC635\uC158 \u2192 \uC720\uD6A8 \uC635\uC158 \uC804\uCCB4 \u2192 \uB113\uAC8C (F2 \uB204\uB97C \uB54C\uB9C8\uB2E4)\n\uB808\uBCA8\uB9C1 \uC911 \uC7A5\uBE44\uAC00 \uBC84\uAC70\uC6CC \uBCF4\uC774\uBA74 \uC624\uBC84\uB808\uC774\uB85C \uD55C \uBC88 \uC54C\uB9BC (\uC800\uD56D\u00B7\uBB34\uAE30 DPS\u00B7\uC624\uB798\uB41C \uBC29\uC5B4\uAD6C)\n\uBE4C\uB4DC \uACC4\uD68D\uC758 \uBD80\uC704\uBCC4 \uB8EC \uCD94\uCC9C, \uD488\uC9C8 20%\uC77C \uB54C \uBC29\uC5B4\uB3C4\u00B7\uD68C\uD53C \uC22B\uC790 \uD45C\uC2DC\nF3\uB85C \uC800\uC7A5\uD55C \uC7A5\uBE44\uC5D0 F2\uB97C \uB20C\uB7EC\uB3C4 \uD310\uC815\u00B7\uC81C\uC791 \uC548\uB0B4\uAC00 \uADF8\uB300\uB85C \uB098\uC640\uC694\n\uC0C8 \uBC84\uC804\uC744 \uB2E4\uB978 \uD3F4\uB354\uC5D0\uC11C \uC2E4\uD589\uD558\uBA74 \uC608\uC804 \uB3C4\uC6B0\uBBF8\uB97C \uB044\uACE0 \uBC14\uB85C \uBC14\uB00C\uC5B4\uC694",
-  "publishedAt": "2026-12-17T16:33:11.1257265+00:00",
+  "notes": "\uC5C5\uB370\uC774\uD2B8 \uC11C\uBC84\uB97C \uC0C8 \uC8FC\uC18C\uB85C \uC62E\uACBC\uC5B4\uC694 (\uC55E\uC73C\uB85C \uC5C5\uB370\uC774\uD2B8\uB294 \uC774\uCABD\uC5D0\uC11C \uC640\uC694)\n\uD504\uB85C\uADF8\uB7A8\uC744 \uB354 \uAC00\uBCCD\uAC8C \uC815\uB9AC\uD588\uC5B4\uC694",
+  "publishedAt": "2026-12-18T07:22:08.5795645+00:00",
   "files": [
+    {
+      "path": "Data/act-todo.json",
+      "size": 6000,
+      "sha256": "c82f2224f878858edae2c9eddbbe780a8c4b1e687472a38fb6e8d97eb4c690dd"
+    },
+    {
+      "path": "Data/currency-info.json",
+      "size": 126650,
+      "sha256": "77dfb5bf95d16eb57f9e9b0c7e62d49fa6cb98dc856c5e4566efe3354ab753ae"
+    },
     {
       "path": "Data/currency.json",
       "size": 54953,
@@ -20,6 +30,21 @@
       "path": "Data/items.json",
       "size": 535735,
       "sha256": "2ffdb226e4c43b335ec85f1c49a67d1fbbd7ea948c13fc1b347123c7fe2d74d5"
+    },
+    {
+      "path": "Data/league-guide.json",
+      "size": 5402,
+      "sha256": "42739dc0f532acfcfd13b104f98422e11ff6d79aaf27546a6a229fbb104883b4"
+    },
+    {
+      "path": "Data/map-content.json",
+      "size": 16001,
+      "sha256": "5502c7233f535369cc16c08368b1dc3d7e3741c651d91ab0146eeb904030eb8d"
+    },
+    {
+      "path": "Data/maps.json",
+      "size": 42157,
+      "sha256": "78d2e6c301e07b562d58f17d3adbb2847181ea501adb0f964b5f77430bcc644c"
     },
     {
       "path": "Data/modtiers.json",
@@ -37,6 +62,11 @@
       "sha256": "85e9f641c6d56722478641ab6856978a595a3460cb27ccccb8f8771ca144f38e"
     },
     {
+      "path": "Data/primer.json",
+      "size": 65778,
+      "sha256": "3a1262b343eda526b2014c432dec123d1bc595419c05558b9a307d783abce767"
+    },
+    {
       "path": "Data/profiles/bear-shaman.json",
       "size": 37104,
       "sha256": "2b6fdfe4691967867fd6bad697ede9103896081d5ca9e6375ff41a07b28a342b"
@@ -48,26 +78,32 @@
     },
     {
       "path": "PoE2Helper.exe",
-      "size": 146357827,
-      "sha256": "89d0e8e3105c7cdfcd9664689e25c3938fbad1c9169cef519e4aaeb8f9af3c85"
+      "size": 100695368,
+      "sha256": "fb922d52c21a1706782df200b2ed69cb0fef5738e96332c0b0a02c7f70c53de2"
     },
     {
       "path": "\uC0AC\uC6A9\uBC95.md",
-      "size": 13107,
-      "sha256": "c69a89abd5f5185a521ddc2af093318af259fa5ea6f2037b076467eae986aeb4"
+      "size": 16534,
+      "sha256": "9b65e986b26967c0d3f297144d9381475f36cf94847df44d28cbc9f9dc715417"
     }
   ],
   "assetUrls": {
+    "c82f2224f878858edae2c9eddbbe780a8c4b1e687472a38fb6e8d97eb4c690dd": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-c82f2224f878858edae2c9eddbbe780a8c4b1e687472a38fb6e8d97eb4c690dd",
+    "77dfb5bf95d16eb57f9e9b0c7e62d49fa6cb98dc856c5e4566efe3354ab753ae": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-77dfb5bf95d16eb57f9e9b0c7e62d49fa6cb98dc856c5e4566efe3354ab753ae",
     "4f69504b127dd42e3d9703e5b61ddbf0a4688e5c77a010ed7902e3a8318f60ba": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-4f69504b127dd42e3d9703e5b61ddbf0a4688e5c77a010ed7902e3a8318f60ba",
     "e09a5e301c40171cbb3c5ba7610371f540f7b51a7f085faf4d2e26514e8034ab": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-e09a5e301c40171cbb3c5ba7610371f540f7b51a7f085faf4d2e26514e8034ab",
     "2ffdb226e4c43b335ec85f1c49a67d1fbbd7ea948c13fc1b347123c7fe2d74d5": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-2ffdb226e4c43b335ec85f1c49a67d1fbbd7ea948c13fc1b347123c7fe2d74d5",
+    "42739dc0f532acfcfd13b104f98422e11ff6d79aaf27546a6a229fbb104883b4": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-42739dc0f532acfcfd13b104f98422e11ff6d79aaf27546a6a229fbb104883b4",
+    "5502c7233f535369cc16c08368b1dc3d7e3741c651d91ab0146eeb904030eb8d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-5502c7233f535369cc16c08368b1dc3d7e3741c651d91ab0146eeb904030eb8d",
+    "78d2e6c301e07b562d58f17d3adbb2847181ea501adb0f964b5f77430bcc644c": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-78d2e6c301e07b562d58f17d3adbb2847181ea501adb0f964b5f77430bcc644c",
     "b887bede73c2da9d1874b8ed697051a873f334505004c3cc81d113a210fd891e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-b887bede73c2da9d1874b8ed697051a873f334505004c3cc81d113a210fd891e",
     "2beb5750235ba18b54fd3012d2e544176cdb2afe940f25b29b1c67679940f790": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-2beb5750235ba18b54fd3012d2e544176cdb2afe940f25b29b1c67679940f790",
     "85e9f641c6d56722478641ab6856978a595a3460cb27ccccb8f8771ca144f38e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-85e9f641c6d56722478641ab6856978a595a3460cb27ccccb8f8771ca144f38e",
+    "3a1262b343eda526b2014c432dec123d1bc595419c05558b9a307d783abce767": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-3a1262b343eda526b2014c432dec123d1bc595419c05558b9a307d783abce767",
     "2b6fdfe4691967867fd6bad697ede9103896081d5ca9e6375ff41a07b28a342b": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-2b6fdfe4691967867fd6bad697ede9103896081d5ca9e6375ff41a07b28a342b",
     "12fc948b42853b2876f357ce14365dcedc0b4e3215c74af478f0e99330354ece": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-12fc948b42853b2876f357ce14365dcedc0b4e3215c74af478f0e99330354ece",
-    "89d0e8e3105c7cdfcd9664689e25c3938fbad1c9169cef519e4aaeb8f9af3c85": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-89d0e8e3105c7cdfcd9664689e25c3938fbad1c9169cef519e4aaeb8f9af3c85",
-    "c69a89abd5f5185a521ddc2af093318af259fa5ea6f2037b076467eae986aeb4": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-c69a89abd5f5185a521ddc2af093318af259fa5ea6f2037b076467eae986aeb4"
+    "fb922d52c21a1706782df200b2ed69cb0fef5738e96332c0b0a02c7f70c53de2": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-fb922d52c21a1706782df200b2ed69cb0fef5738e96332c0b0a02c7f70c53de2",
+    "9b65e986b26967c0d3f297144d9381475f36cf94847df44d28cbc9f9dc715417": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-poe2helper/e-9b65e986b26967c0d3f297144d9381475f36cf94847df44d28cbc9f9dc715417"
   },
   "assetPartSize": 1073741824,
   "encrypted": true
