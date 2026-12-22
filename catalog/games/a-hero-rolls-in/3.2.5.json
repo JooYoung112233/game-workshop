@@ -1,10 +1,10 @@
 {
   "gameId": "a-hero-rolls-in",
-  "version": "3.0.18",
+  "version": "3.2.5",
   "executable": "AHeroRollsIn.exe",
   "arguments": "",
-  "notes": "\uBC84\uC12F \uB3D9\uAD74\uC5D0\uC11C \uB450 \uBC88\uC9F8 \uC8FC\uC0AC\uC704\uB97C, \uD3D0\uAD11\uC5D0\uC11C \uC138 \uBC88\uC9F8 \uC8FC\uC0AC\uC704\uB97C \uC4F8 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uB354 \uAE4A\uC774 \uBAA8\uD5D8\uD558\uBA74 \uC6D0\uD558\uB294 \uC21C\uAC04\uC5D0 \uC8FC\uC0AC\uC704\uB97C \uD558\uB098 \uB354 \uAD74\uB9AC\uB294 \uC220\uC0AC\uC758 \uD798\uB3C4 \uC5BB\uC2B5\uB2C8\uB2E4.\r\n\r\n[\uC8FC\uC0AC\uC704 \uAC00\uBC29]\r\n- \uC77C\uBC18 \uC8FC\uC0AC\uC704\uB294 \uACE0\uBAA9 \uC232\uC5D0\uC11C 1\uAC1C, \uBC84\uC12F \uB3D9\uAD74\uC5D0\uC11C 2\uAC1C, \uD3D0\uAD11\uBD80\uD130 3\uAC1C\uB97C \uAD74\uB9BD\uB2C8\uB2E4. \uC7A5\uC18C\uC5D0 \uB530\uB77C \uC7A5\uCC29 \uCE78 \uC218\uAC00 \uC790\uB3D9\uC73C\uB85C \uBC14\uB01D\uB2C8\uB2E4.\r\n- \uBC84\uC12F \uB3D9\uAD74\uACFC \uD3D0\uAD11\uC5D0 \uCC98\uC74C \uB3C4\uCC29\uD558\uBA74 \uBC18\uC9DD\uC774\uB294 \uAC00\uBC29\uC744 \uB20C\uB7EC \uBCF4\uC138\uC694. \uD0A4\uB9C1\uC5D0\uC11C \uB098\uC628 \uC5F4\uC1E0\uAC00 \uC0C8 \uC2AC\uB86F\uC758 \uC790\uBB3C\uC1E0\uB97C \uC5FD\uB2C8\uB2E4. \uC774\uB54C Roll\uC774\uB098 Space\uB97C \uBA3C\uC800 \uB20C\uB7EC\uB3C4 \uAE08\uD654\uAC00 \uC18C\uBAA8\uB418\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.\r\n- \uACF5\uBC29\uC758 \uB450 \uBC88\uC9F8\u00B7\uC138 \uBC88\uC9F8 \uC8FC\uC0AC\uC704 \uC5F0\uAD6C\uB97C \uC5C6\uC574\uC2B5\uB2C8\uB2E4. \uAE30\uC874\uC5D0 \uC5F0\uAD6C\uD55C \uC800\uC7A5 \uC2AC\uB86F\uC5D0\uB294 \uAD6C\uB9E4\uD55C \uD56D\uBAA9\uC5D0 \uB530\uB77C \uC8FC\uC0AC\uC704 \uCF54\uC778 4\uAC1C\uC640 80\uAC1C\uB97C \uAC01\uAC01 \uD55C \uBC88\uC529 \uB3CC\uB824\uB4DC\uB9BD\uB2C8\uB2E4.\r\n- \uAC00\uBC29\uACFC \uD504\uB9AC\uC14B \uC544\uC774\uCF58\uC744 \uAD6C\uBD84\uD588\uC2B5\uB2C8\uB2E4. \uD504\uB9AC\uC14B\uC744 \uBD88\uB7EC\uC624\uBA74 \uD604\uC7AC \uC7A5\uC18C\uC758 \uC7A5\uCC29 \uCE78\uB9CC \uCC44\uC6B0\uACE0, \uC800\uC7A5\uD55C \uC870\uD569\uC740 \uADF8\uB300\uB85C \uB0A8\uC2B5\uB2C8\uB2E4.\r\n\r\n[\uC220\uC0AC\uC758 \uD798]\r\n- \uD3D0\uAD11\uC758 \uD2C8\uC744 \uC9C0\uB098 \uB370\uBAAC \uC131\uCC44 \uCCB4\uD5D8\uC758 \uB9C8\uC9C0\uB9C9 \uBCF4\uC2A4\uB97C \uCC98\uCE58\uD558\uBA74 \uACF5\uBA85\uC11D\uC744 \uC5BB\uC2B5\uB2C8\uB2E4. \uC6D4\uB4DC\uB9F5\uC5D0\uC11C \uBE5B\uB098\uB294 \uAC00\uBC29\uC744 \uB20C\uB7EC \uC220\uC0AC\uC758 \uD798\uC744 \uAE68\uC6B0\uC138\uC694.\r\n- \uC5BC\uC74C \uC9C0\uD558\uBB18\uC9C0\uBD80\uD130 \uAD6C\uC5ED\uB2F9 \uD55C \uBC88, \uC6D0\uD558\uB294 Roll\uC5D0 \uAE30\uBCF8 \uC8FC\uC0AC\uC704 1\uAC1C\uB97C \uB354\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.\r\n\r\n[\uD654\uBA74\uACFC \uC870\uC791]\r\n- \uC8FC\uC0AC\uC704\uC758 \uB208\uACFC \uC724\uACFD\uC120\uC744 \uB2E4\uB4EC\uACE0 \uC601\uC785, \uCE74\uB4DC \uC120\uD0DD, \uBCF4\uC0C1 \uD654\uBA74\uC758 \uBC84\uD2BC\uACFC \uAE00\uC790\uB97C \uC815\uB3C8\uD588\uC2B5\uB2C8\uB2E4.\r\n- \uACF5\uBC29 \uC5F0\uAD6C \uC5F0\uACB0\uC120\uC744 \uC815\uB9AC\uD558\uACE0 \uAE30\uB85D\uAD00\uACFC \uBCF4\uC0C1 \uD654\uBA74\uC5D0\uC11C \uAE00\uC790\uC640 \uBC84\uD2BC\uC774 \uACB9\uCE58\uB294 \uBB38\uC81C\uB97C \uACE0\uCCE4\uC2B5\uB2C8\uB2E4.",
-  "publishedAt": "2026-12-14T20:06:29.3641359+00:00",
+  "notes": "\uACE0\uBAA9 \uC232\uC758 \uBD84\uC704\uAE30\uC5D0 \uB9DE\uCDB0 \uC6D4\uB4DC\uB9F5\uACFC \uB9C8\uC744, \uC804\uD22C \uBC30\uACBD\uC744 \uC0C8\uB85C \uADF8\uB838\uC2B5\uB2C8\uB2E4.\n\n[\uB9C8\uC744\uACFC \uC6D4\uB4DC\uB9F5]\n- \uC7A5\uC18C\uB9C8\uB2E4 \uBC14\uB2E5\uACFC \uAE38, \uB098\uBB34\uC640 \uBC14\uC704\uB97C \uB2E4\uB4EC\uACE0 \uAC74\uBB3C\uC758 \uC0C9\uACFC \uC724\uACFD\uC120\uC744 \uBC30\uACBD\uC5D0 \uB9DE\uCDC4\uC2B5\uB2C8\uB2E4.\n- \uC6D0\uC815 \uAE30\uB85D\uAD00\uC73C\uB85C \uB0B4\uB824\uAC00\uB294 \uACC4\uB2E8\uC744 \uB193\uACE0 \uCC9C\uBB38\uB300 \uC704 \uBCC4\uC790\uB9AC\uC758 \uAC80\uC740 \uC5BC\uB8E9\uC744 \uC5C6\uC574\uC2B5\uB2C8\uB2E4.\n- \uB300\uC7A5\uAC04\uC758 \uBAA8\uB8E8\uC640 \uB9DD\uCE58\uB97C \uC0C8\uB85C \uADF8\uB838\uC2B5\uB2C8\uB2E4. \uB9DD\uCE58\uB97C \uB0B4\uB9AC\uCE60 \uB54C\uB3C4 \uAC15\uD654\uD560 \uC8FC\uC0AC\uC704 \uC774\uB984\uC774 \uBCF4\uC785\uB2C8\uB2E4.\n\n[\uCD08\uC0C1\uD654\uC640 \uC720\uBB3C]\n- \uB3C4\uAC10\uC5D0\uC11C \uD751\uB9C8 \uB370\uBAAC \uAE30\uC218\uAC00 \uB9D0\uC744 \uD0C0\uACE0 \uAC80\uC744 \uB4E0 \uBAA8\uC2B5\uC774 \uBCF4\uC785\uB2C8\uB2E4. \uB85C\uC6EC\uACFC \uBBF8\uB77C\uC758 \uCD08\uC0C1\uD654\uB3C4 \uB9CC\uB0A0 \uB54C\uC758 \uBAA8\uC2B5\uC73C\uB85C \uB9DE\uCDC4\uC2B5\uB2C8\uB2E4.\n- \uAC01\uC131\uD55C \uBAA8\uD5D8\uAC00\uC758 \uC7A5\uBE44\uC5D0 \uB2E4\uB978 \uC0C9\uC758 \uC810\uACFC \uC120\uC774 \uC0DD\uAE30\uB358 \uBB38\uC81C\uB97C \uACE0\uCCE4\uC2B5\uB2C8\uB2E4.\n- \uCE58\uC720\uC758 \uC0AC\uACFC, \uC11C\uB9AC\uC758 \uC0AC\uACFC\uC640 \uC6D0\uC815 \uB2A5\uB825\uC5D0 \uC5F0\uACB0\uB41C \uC720\uBB3C \uB4F1 23\uC885\uC758 \uADF8\uB9BC\uC744 \uBC14\uAFE8\uC2B5\uB2C8\uB2E4.\n\n[\uC804\uD22C\uC640 \uC8FC\uC0AC\uC704]\n- \uC8FC\uC0AC\uC704 \uB358\uC804\uC5D0\uC11C \uC218\uD638\uAE30\uC0AC\uC758 \uBC29\uBCBD \uBC94\uC704\uB97C \uC54C\uC544\uBCF4\uAE30 \uC27D\uAC8C \uD588\uC2B5\uB2C8\uB2E4.\n- \uBAA8\uD5D8\uAC00\uC758 \uD328\uC2DC\uBE0C \uD45C\uC2DC\uAC00 \uB4A4\uC5D0 \uC120 \uB3D9\uB8CC\uB97C \uAC00\uB9AC\uBA74 \uC228\uAE30\uACE0, \uC2A4\uD0AC \uC774\uB984\uC740 \uCCB4\uB825\uBC14 \uC704\uB85C \uB744\uC6C1\uB2C8\uB2E4.\n- \uC5B4\uB824\uC6C0\uACFC \uC545\uBABD\uC5D0\uC11C \uACE0\uBAA9 \uC232 9\uAD6C\uC5ED\uC744 \uC870\uAE08 \uC27D\uAC8C \uC870\uC815\uD588\uC2B5\uB2C8\uB2E4. \uC5B4\uB824\uC6C0\uC5D0\uC11C\uB294 \uBC84\uC12F \uB3D9\uAD74\uACFC \uD3D0\uAD11\uC758 \uB9C8\uC9C0\uB9C9 \uBCF4\uC2A4\uC804\uC744 \uC870\uAE08 \uB354 \uC5B4\uB835\uAC8C \uC870\uC815\uD588\uC2B5\uB2C8\uB2E4.\n- \uCCAB \uC6E8\uC774\uBE0C\uC5D0\uC11C \uBE5B\uC758 \uC7A5\uB9C9 \uB4F1 \uBCF4\uD638\uB9C9 \uD6A8\uACFC\uAC00 \uBE60\uC9C0\uB358 \uBB38\uC81C\uB97C \uACE0\uCCE4\uC2B5\uB2C8\uB2E4.\n- \uC885\uC9C0\uAE30 \uC131\uC18C\uC5D0\uC11C \uB300\uC885\uC758 \uC751\uB2F5 \uC790\uB9AC\uAC00 \uBE44\uAC70\uB098 \uB2F4\uB2F9 \uBAA8\uD5D8\uAC00\uAC00 \uC4F0\uB7EC\uC84C\uC744 \uB54C \uC804\uD22C\uAC00 \uBA48\uCD9C \uC218 \uC788\uB358 \uBB38\uC81C\uB97C \uACE0\uCCE4\uC2B5\uB2C8\uB2E4.\n- \uCCAB Roll \uBE44\uC6A9\uC774 \uB192\uC740 \uC8FC\uC0AC\uC704\uB97C \uC7A5\uCC29\uD55C \uB4A4 \uC6D0\uC815\uC744 \uC774\uC5B4\uAC08 \uB54C \uBCF4\uC720 \uAE08\uD654\uAC00 \uB298\uC5B4\uB098\uB358 \uBB38\uC81C\uB97C \uACE0\uCCE4\uC2B5\uB2C8\uB2E4.",
+  "publishedAt": "2026-12-22T19:40:54.1165276+00:00",
   "files": [
     {
       "path": "AHeroRollsIn.exe",
@@ -13,23 +13,13 @@
     },
     {
       "path": "AHeroRollsIn_Data/Managed/Assembly-CSharp.dll",
-      "size": 2509824,
-      "sha256": "5b0b87d9794284afcf056b20791b535768aa3caf8a7b1b96dd133e2ffd809b11"
-    },
-    {
-      "path": "AHeroRollsIn_Data/Managed/LayerLab.ArtMakerUnity.dll",
-      "size": 61952,
-      "sha256": "54b5902a6750a22e8bf0aa96e0b5546cd747a7799c70d721ba557b969ce7f062"
-    },
-    {
-      "path": "AHeroRollsIn_Data/Managed/Lofelt.NiceVibrations.Demo.dll",
-      "size": 50176,
-      "sha256": "f6f1d10c2fcc2eb087a35faf5ae9521bb43b1572484342655287c3c7f08674d8"
+      "size": 3074048,
+      "sha256": "cd5ea2a7281fec0af05eb5b456c474386b263e2cfaca7704e4a507f1dc8a0863"
     },
     {
       "path": "AHeroRollsIn_Data/Managed/Lofelt.NiceVibrations.dll",
       "size": 17408,
-      "sha256": "dbaee338d6cb109aeede91eeee67833bd6272c92c791846f1c79f6ede7fb9163"
+      "sha256": "7b0bb7f6dacfd462622696437875c1e581d01e6944d8d352c847083e59d6318a"
     },
     {
       "path": "AHeroRollsIn_Data/Managed/Mono.Security.dll",
@@ -38,8 +28,8 @@
     },
     {
       "path": "AHeroRollsIn_Data/Managed/MoreMountains.Tools.dll",
-      "size": 1423872,
-      "sha256": "e66ef991009f135d07eb606b69b4f1cfdad74eb4b8402b703281c519a5d8d482"
+      "size": 1398784,
+      "sha256": "96a46d9bc5321d58cf138268bf456e517f49caf050ec94b665a630e192ae1a01"
     },
     {
       "path": "AHeroRollsIn_Data/Managed/Newtonsoft.Json.dll",
@@ -682,19 +672,14 @@
       "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5"
     },
     {
-      "path": "AHeroRollsIn_Data/Plugins/x86_64/lib_burst_generated.dll",
-      "size": 64512,
-      "sha256": "dc4ff627ff25d2fdc6e6ee22dc40538e894d2846a9cd5d0464b6a1c3e604b84d"
-    },
-    {
       "path": "AHeroRollsIn_Data/Resources/unity default resources",
       "size": 5919584,
       "sha256": "696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61"
     },
     {
       "path": "AHeroRollsIn_Data/Resources/unity_builtin_extra",
-      "size": 545316,
-      "sha256": "5f1ca9a60804ba84e457e3d48bdad96b3550ed4494ea1e37b15b6e59a4aeb2fb"
+      "size": 550148,
+      "sha256": "b3ab4018c85cadbf56c2426b1cec65e69145ad57b46773ef8053113888ab2edd"
     },
     {
       "path": "AHeroRollsIn_Data/RuntimeInitializeOnLoads.json",
@@ -703,8 +688,8 @@
     },
     {
       "path": "AHeroRollsIn_Data/ScriptingAssemblies.json",
-      "size": 4079,
-      "sha256": "d0d4cd2139b7247b8ba0921a361597fec4a6b9c7498431af461b833500aabc75"
+      "size": 4011,
+      "sha256": "907ce7a852ae5fa1c9ea69f5c47943a1ae06bc0e494ce151e32399d3f3a28eba"
     },
     {
       "path": "AHeroRollsIn_Data/app.info",
@@ -714,17 +699,17 @@
     {
       "path": "AHeroRollsIn_Data/boot.config",
       "size": 156,
-      "sha256": "e0c864e20ac7569b64105c8adc3a4b1cb32416e0041932b13a090df5cd4ddc45"
+      "sha256": "070788cbd0b2d9febffa9391e8d8f44f1fb3cece5a4e783efc694e8cb0370058"
     },
     {
       "path": "AHeroRollsIn_Data/globalgamemanagers",
-      "size": 4368868,
-      "sha256": "cd1350075b7fdd2021965db86a1ad43dac4ed52f045b4d1f1c78a864fd72fa23"
+      "size": 4372900,
+      "sha256": "e8a9d5afc09bd1ba2c9e7b997e49c05fdc7f4de6986585ea89c88941f956c02d"
     },
     {
       "path": "AHeroRollsIn_Data/globalgamemanagers.assets",
-      "size": 181024,
-      "sha256": "43499394e964375c123abe290fc81dfcf561a14f789dcaa61965ecd17b45dd22"
+      "size": 174000,
+      "sha256": "7e20532632018739446af543f452e5ac2eeb9776a0f1cd40d42ac1bc934169cb"
     },
     {
       "path": "AHeroRollsIn_Data/globalgamemanagers.assets.resS",
@@ -734,27 +719,27 @@
     {
       "path": "AHeroRollsIn_Data/level0",
       "size": 12740,
-      "sha256": "c8e23406e169982d6e9b6436d073031f0d877c870769f3f56291281f6caf2366"
+      "sha256": "5dee0c1e1952cdd5cffedc25edf6150ec03b365282154d090d73b17ae740fb1a"
     },
     {
       "path": "AHeroRollsIn_Data/resources.assets",
-      "size": 60509824,
-      "sha256": "25cd35f1639302046bf90b056b151c6977d46dc5166dd5236c9089e8e58c5ed5"
+      "size": 60560816,
+      "sha256": "166034aa688d6ff0a2e83072902bce4b4c215a5fa7f2b746cdf9e7ff3c7be525"
     },
     {
       "path": "AHeroRollsIn_Data/resources.assets.resS",
-      "size": 620234512,
-      "sha256": "832a8f7c134eb4ca1d84e95e74e18f377e8a4fb3f6b458628351f357c75bd537"
+      "size": 692993216,
+      "sha256": "83ebf427ab2ff4439827930e45ea42a760cdd2a3e1f0d4f44a93fbb66c497ff0"
     },
     {
       "path": "AHeroRollsIn_Data/resources.resource",
-      "size": 28799200,
-      "sha256": "0f14ed6ba44e2bfb226664b5b00c099a98c86802917f35f907f782dae7bf8918"
+      "size": 19035968,
+      "sha256": "6217609d9a773b1e9913a52ce531ae796d7a0a716928bdc8ecae19add7e55db0"
     },
     {
       "path": "AHeroRollsIn_Data/sharedassets0.assets",
       "size": 2005104,
-      "sha256": "35597484bb6b0a5c50e103379e89907d54c4b43a5155e73d1c4529bc5b6e6277"
+      "sha256": "1d9fd11bed416dd617f387f69a033831250b866640522aa84b6ccd17e27db344"
     },
     {
       "path": "AHeroRollsIn_Data/sharedassets0.assets.resS",
@@ -763,8 +748,8 @@
     },
     {
       "path": "AudioCredits.txt",
-      "size": 2525,
-      "sha256": "4e96c5b199064a3a763f9e4df13a59672dcb73d9d1ec51e9d1b332cba1fe2f97"
+      "size": 2543,
+      "sha256": "1f2458ef8aa6f2660f491174f6a8a1dd577ce01bfdbae1232656e9cd60640f31"
     },
     {
       "path": "D3D12/D3D12Core.dll",
@@ -899,12 +884,10 @@
   ],
   "assetUrls": {
     "c938d7223610c98c04ce44d7024f8a10b29ff0e06af1e94e22c618f10250c36f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-c938d7223610c98c04ce44d7024f8a10b29ff0e06af1e94e22c618f10250c36f",
-    "5b0b87d9794284afcf056b20791b535768aa3caf8a7b1b96dd133e2ffd809b11": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-5b0b87d9794284afcf056b20791b535768aa3caf8a7b1b96dd133e2ffd809b11",
-    "54b5902a6750a22e8bf0aa96e0b5546cd747a7799c70d721ba557b969ce7f062": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-54b5902a6750a22e8bf0aa96e0b5546cd747a7799c70d721ba557b969ce7f062",
-    "f6f1d10c2fcc2eb087a35faf5ae9521bb43b1572484342655287c3c7f08674d8": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-f6f1d10c2fcc2eb087a35faf5ae9521bb43b1572484342655287c3c7f08674d8",
-    "dbaee338d6cb109aeede91eeee67833bd6272c92c791846f1c79f6ede7fb9163": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-dbaee338d6cb109aeede91eeee67833bd6272c92c791846f1c79f6ede7fb9163",
+    "cd5ea2a7281fec0af05eb5b456c474386b263e2cfaca7704e4a507f1dc8a0863": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-cd5ea2a7281fec0af05eb5b456c474386b263e2cfaca7704e4a507f1dc8a0863",
+    "7b0bb7f6dacfd462622696437875c1e581d01e6944d8d352c847083e59d6318a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-7b0bb7f6dacfd462622696437875c1e581d01e6944d8d352c847083e59d6318a",
     "92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6",
-    "e66ef991009f135d07eb606b69b4f1cfdad74eb4b8402b703281c519a5d8d482": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-e66ef991009f135d07eb606b69b4f1cfdad74eb4b8402b703281c519a5d8d482",
+    "96a46d9bc5321d58cf138268bf456e517f49caf050ec94b665a630e192ae1a01": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-96a46d9bc5321d58cf138268bf456e517f49caf050ec94b665a630e192ae1a01",
     "a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f",
     "762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb",
     "5b1b1c83ba3d135c2fdfe425842fbe9c7432878b7e468623acb554c69b4c130f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-5b1b1c83ba3d135c2fdfe425842fbe9c7432878b7e468623acb554c69b4c130f",
@@ -1033,23 +1016,22 @@
     "8f2aecd47f8d3a5bae0ba8939f644a20daa07b11dafe10edafce2d033ee137c4": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-8f2aecd47f8d3a5bae0ba8939f644a20daa07b11dafe10edafce2d033ee137c4",
     "325180384a6768deb93a947fdfd727f934f157cda18588406d9a23a058b3f27a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-325180384a6768deb93a947fdfd727f934f157cda18588406d9a23a058b3f27a",
     "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5",
-    "dc4ff627ff25d2fdc6e6ee22dc40538e894d2846a9cd5d0464b6a1c3e604b84d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-dc4ff627ff25d2fdc6e6ee22dc40538e894d2846a9cd5d0464b6a1c3e604b84d",
     "696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61",
-    "5f1ca9a60804ba84e457e3d48bdad96b3550ed4494ea1e37b15b6e59a4aeb2fb": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-5f1ca9a60804ba84e457e3d48bdad96b3550ed4494ea1e37b15b6e59a4aeb2fb",
+    "b3ab4018c85cadbf56c2426b1cec65e69145ad57b46773ef8053113888ab2edd": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-b3ab4018c85cadbf56c2426b1cec65e69145ad57b46773ef8053113888ab2edd",
     "124a60efaec710ebb6f6c2af290e3a35ce5f2dca060140b0a15f3079829a71a1": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-124a60efaec710ebb6f6c2af290e3a35ce5f2dca060140b0a15f3079829a71a1",
-    "d0d4cd2139b7247b8ba0921a361597fec4a6b9c7498431af461b833500aabc75": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-d0d4cd2139b7247b8ba0921a361597fec4a6b9c7498431af461b833500aabc75",
+    "907ce7a852ae5fa1c9ea69f5c47943a1ae06bc0e494ce151e32399d3f3a28eba": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-907ce7a852ae5fa1c9ea69f5c47943a1ae06bc0e494ce151e32399d3f3a28eba",
     "2c2dd1ceed23c1f246a17793591eb0bf71a2214a1b09d489b97793e7d7fb2aff": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-2c2dd1ceed23c1f246a17793591eb0bf71a2214a1b09d489b97793e7d7fb2aff",
-    "e0c864e20ac7569b64105c8adc3a4b1cb32416e0041932b13a090df5cd4ddc45": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-e0c864e20ac7569b64105c8adc3a4b1cb32416e0041932b13a090df5cd4ddc45",
-    "cd1350075b7fdd2021965db86a1ad43dac4ed52f045b4d1f1c78a864fd72fa23": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-cd1350075b7fdd2021965db86a1ad43dac4ed52f045b4d1f1c78a864fd72fa23",
-    "43499394e964375c123abe290fc81dfcf561a14f789dcaa61965ecd17b45dd22": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-43499394e964375c123abe290fc81dfcf561a14f789dcaa61965ecd17b45dd22",
+    "070788cbd0b2d9febffa9391e8d8f44f1fb3cece5a4e783efc694e8cb0370058": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-070788cbd0b2d9febffa9391e8d8f44f1fb3cece5a4e783efc694e8cb0370058",
+    "e8a9d5afc09bd1ba2c9e7b997e49c05fdc7f4de6986585ea89c88941f956c02d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-e8a9d5afc09bd1ba2c9e7b997e49c05fdc7f4de6986585ea89c88941f956c02d",
+    "7e20532632018739446af543f452e5ac2eeb9776a0f1cd40d42ac1bc934169cb": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-7e20532632018739446af543f452e5ac2eeb9776a0f1cd40d42ac1bc934169cb",
     "39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a",
-    "c8e23406e169982d6e9b6436d073031f0d877c870769f3f56291281f6caf2366": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-c8e23406e169982d6e9b6436d073031f0d877c870769f3f56291281f6caf2366",
-    "25cd35f1639302046bf90b056b151c6977d46dc5166dd5236c9089e8e58c5ed5": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-25cd35f1639302046bf90b056b151c6977d46dc5166dd5236c9089e8e58c5ed5",
-    "832a8f7c134eb4ca1d84e95e74e18f377e8a4fb3f6b458628351f357c75bd537": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-832a8f7c134eb4ca1d84e95e74e18f377e8a4fb3f6b458628351f357c75bd537",
-    "0f14ed6ba44e2bfb226664b5b00c099a98c86802917f35f907f782dae7bf8918": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-0f14ed6ba44e2bfb226664b5b00c099a98c86802917f35f907f782dae7bf8918",
-    "35597484bb6b0a5c50e103379e89907d54c4b43a5155e73d1c4529bc5b6e6277": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-35597484bb6b0a5c50e103379e89907d54c4b43a5155e73d1c4529bc5b6e6277",
+    "5dee0c1e1952cdd5cffedc25edf6150ec03b365282154d090d73b17ae740fb1a": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-5dee0c1e1952cdd5cffedc25edf6150ec03b365282154d090d73b17ae740fb1a",
+    "166034aa688d6ff0a2e83072902bce4b4c215a5fa7f2b746cdf9e7ff3c7be525": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-166034aa688d6ff0a2e83072902bce4b4c215a5fa7f2b746cdf9e7ff3c7be525",
+    "83ebf427ab2ff4439827930e45ea42a760cdd2a3e1f0d4f44a93fbb66c497ff0": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-83ebf427ab2ff4439827930e45ea42a760cdd2a3e1f0d4f44a93fbb66c497ff0",
+    "6217609d9a773b1e9913a52ce531ae796d7a0a716928bdc8ecae19add7e55db0": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-6217609d9a773b1e9913a52ce531ae796d7a0a716928bdc8ecae19add7e55db0",
+    "1d9fd11bed416dd617f387f69a033831250b866640522aa84b6ccd17e27db344": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-1d9fd11bed416dd617f387f69a033831250b866640522aa84b6ccd17e27db344",
     "87a4847eade1de49f6aac782a74b9929acbdb3c0f8b36d7750474215f1880479": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-87a4847eade1de49f6aac782a74b9929acbdb3c0f8b36d7750474215f1880479",
-    "4e96c5b199064a3a763f9e4df13a59672dcb73d9d1ec51e9d1b332cba1fe2f97": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-4e96c5b199064a3a763f9e4df13a59672dcb73d9d1ec51e9d1b332cba1fe2f97",
+    "1f2458ef8aa6f2660f491174f6a8a1dd577ce01bfdbae1232656e9cd60640f31": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-1f2458ef8aa6f2660f491174f6a8a1dd577ce01bfdbae1232656e9cd60640f31",
     "625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052",
     "11055e1101c73f4a7dc9d9f964a7dfa15e8c453c3154ec27aeb939ac29da6db0": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-11055e1101c73f4a7dc9d9f964a7dfa15e8c453c3154ec27aeb939ac29da6db0",
     "e7a5e2082ec83ae357327a85fbc66228db527a013f0550d12027cccd96aa6192": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-a-hero-rolls-in/e-e7a5e2082ec83ae357327a85fbc66228db527a013f0550d12027cccd96aa6192",
