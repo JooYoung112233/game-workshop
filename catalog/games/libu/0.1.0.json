@@ -1,0 +1,223 @@
+{
+  "gameId": "libu",
+  "version": "0.1.0",
+  "executable": "LibuPort.exe",
+  "arguments": "",
+  "notes": "LIBU 0.1.0 \u00B7 \uCCAB \uACF5\uAC1C\uD310\n\n\uBE57\uAE38\uC5D0\uC11C \uC2DC\uC791\uD574 \uB2E4\uC12F \uC7A5\uC758 \uC0AC\uC9C4\uC744 \uAC70\uCCD0 \uB9C8\uC9C0\uB9C9 \uBA74\uD68C\uAE4C\uC9C0 \uD50C\uB808\uC774\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uB2E4\uC74C \uC0AC\uC9C4\uC744 \uD574\uAE08\uD560 \uB54C\uB9C8\uB2E4 \uC9C4\uD589 \uC0C1\uD669\uC774 \uC790\uB3D9\uC73C\uB85C \uC800\uC7A5\uB429\uB2C8\uB2E4.\n\n\uBC29\uD5A5\uD0A4\uC640 Enter\uB85C \uBA54\uB274\uB97C \uC120\uD0DD\uD558\uACE0, \uC6B4\uC804\uC11D\uC5D0\uC11C\uB294 W\uB85C \uCD9C\uBC1C\uD558\uC138\uC694. WASD \uC774\uB3D9 \u00B7 E \uC870\uC0AC \u00B7 F \uC190\uC804\uB4F1 \u00B7 Tab \uB2E8\uC11C \uBC29\uD5A5 \u00B7 M \uD0C0\uC774\uD2C0\uB85C \uB3CC\uC544\uAC00\uAE30",
+  "publishedAt": "2026-12-24T18:35:35.6107482+00:00",
+  "files": [
+    {
+      "path": "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
+      "size": 2243256,
+      "sha256": "504994f2347a270d536544176a1499b672e32f3036c0925db0eba667f9c2e2c7"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/MsQuic/v220/win64/msquic.dll",
+      "size": 2557648,
+      "sha256": "22e104a400b95cfa9f669e7ec80f4e7bb4647eb535b4a3974a41b40c39cf7c7f"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll",
+      "size": 5453160,
+      "sha256": "248a568317bd54a0e420218ffa3cbd742911d78b71de48264f2c69886a0d6869"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll",
+      "size": 70424,
+      "sha256": "9f0c4c20e2b20b56ff9454efa6fa61d5aeb32b57d0be87c7cf4a34194f58120f"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll",
+      "size": 1735448,
+      "sha256": "36719ad589955e0167389274397a6472cd64459e68fb0d56314db1cb136f8014"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll",
+      "size": 59160,
+      "sha256": "e2c1a90723a1d9ddf843b033309a388a7a5ae051cd235174f31230f40e1f8681"
+    },
+    {
+      "path": "Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll",
+      "size": 868720,
+      "sha256": "610be4c93193b5719014f56541e7c7c26b7eee6cde8d299222325b84bb0092fd"
+    },
+    {
+      "path": "Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll",
+      "size": 18287840,
+      "sha256": "8751153db39ddf645bff0ad19da237403926abbe795759464b1df892c8a461db"
+    },
+    {
+      "path": "Engine/Config/StagedBuild_LibuPort.ini",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Engine/Content/Renderer/TessellationTable.bin",
+      "size": 259568,
+      "sha256": "edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941"
+    },
+    {
+      "path": "Engine/Content/Slate/Cursor/invisible.cur",
+      "size": 326,
+      "sha256": "fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1"
+    },
+    {
+      "path": "Engine/Extras/Redist/en-us/UEPrereqSetup_x64.exe",
+      "size": 50542848,
+      "sha256": "d0ce78f1771cf3ae0b13f01c262c1c6fd3d673d673678d3ca7c0569a75963d27"
+    },
+    {
+      "path": "Engine/Plugins/NNE/NNERuntimeORT/Binaries/ThirdParty/Onnxruntime/Win64/onnxruntime.dll",
+      "size": 13573448,
+      "sha256": "7e90e089d2df40b1a83b11434d6df8f9d963f1d1d684f1c22645660ba3a55772"
+    },
+    {
+      "path": "LibuPort.exe",
+      "size": 168448,
+      "sha256": "ce8a6e576be77a04e5ac6e58a87fc87ad272042e4cde4e737a21eb4b7d471eae"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/D3D12/D3D12Core.dll",
+      "size": 3355456,
+      "sha256": "b32ff10fe40c8d6384fa8cb4337db7ba95917c0547596986148dfe5fd306ca28"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/D3D12/d3d12SDKLayers.dll",
+      "size": 5794624,
+      "sha256": "2650209345c56777783a5cff7ebfd5450d73c643f45d4ddadfb5e46a5293feac"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/DML/DirectML.dll",
+      "size": 14042432,
+      "sha256": "e51e77794bf1dff3007a804de26fec2813413ea4ce14bf894cf52fa1b8863d0e"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/LibuPort-Win64-Shipping.exe",
+      "size": 146910720,
+      "sha256": "d4754ffed56a51a909fe8f751fe43872d4f10dee452ef20ca2b1ac89f6aabbb3"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_atomic-mt-x64.dll",
+      "size": 38680,
+      "sha256": "cf73a8e2e8c23f2c4f32c24dd1fe989b34e0ea98d86be894f176afc9793d64a1"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_chrono-mt-x64.dll",
+      "size": 56600,
+      "sha256": "c01e005151cc07bd401914716549b8aece73dac2d39d82b56421447b2fdfefff"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_filesystem-mt-x64.dll",
+      "size": 161560,
+      "sha256": "0b5a6f3855776356d7888596026a2a87f9c488e454ee3900126259586ede1180"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_iostreams-mt-x64.dll",
+      "size": 69912,
+      "sha256": "639e5f18dac1586b8c943ba8e5b6b277bc98d6414fd6c1267382645d87722f3b"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_program_options-mt-x64.dll",
+      "size": 372504,
+      "sha256": "0749cd456b538eaaf1ec88d0d4523c35247090feadbe13bf082de9f2fdc1883e"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_python311-mt-x64.dll",
+      "size": 213784,
+      "sha256": "eeb7c7a31c65f2cb7d11a807eaf74bc55282c479edc9719fd844d9f4a44f1934"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_regex-mt-x64.dll",
+      "size": 255768,
+      "sha256": "8c9c759c20e3859b74a0e3fa06fb2ebf38ed9ca85425410f041552722794a078"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_system-mt-x64.dll",
+      "size": 30992,
+      "sha256": "2672ae7a2e95c165c07d8ef6cc4540ba23711addb1d0b33ef9efba834be11f66"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/boost_thread-mt-x64.dll",
+      "size": 95512,
+      "sha256": "7652e87121fa20a1e1c118e9a2d3480f94db4fdb0694000b04ac5d14fb0d05c6"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/tbb.dll",
+      "size": 234768,
+      "sha256": "35863379302909cc4c6cc73c388a1d23bc7f5fa668e439dac2264327a4fc41d6"
+    },
+    {
+      "path": "LibuPort/Binaries/Win64/tbbmalloc.dll",
+      "size": 76560,
+      "sha256": "65fc3984517eed2b0758b4d6c6319e2da9dcf7dac1192b793ad04713ceca8fa5"
+    },
+    {
+      "path": "LibuPort/Content/Paks/LibuPort-Windows.pak",
+      "size": 21236376,
+      "sha256": "186e557b18750b2e9fedbc431290ef7ff3926332500fd34dd9c09bb70163ee7d"
+    },
+    {
+      "path": "LibuPort/Content/Paks/LibuPort-Windows.ucas",
+      "size": 375242336,
+      "sha256": "ecd6ef4959da12ab2e665613ca419c546e3dd7ffe152746d9db3252db09f5e44"
+    },
+    {
+      "path": "LibuPort/Content/Paks/LibuPort-Windows.utoc",
+      "size": 866221,
+      "sha256": "1ad869635fba629d9a1a7b317a1132f4518d249a825cb10d60ae131a019f31da"
+    },
+    {
+      "path": "LibuPort/Content/Paks/global.ucas",
+      "size": 2407472,
+      "sha256": "3ff72cc77f5a963a122f25fb87104ed190560a16287a1f9aa306d22356a67ece"
+    },
+    {
+      "path": "LibuPort/Content/Paks/global.utoc",
+      "size": 638,
+      "sha256": "7442455bfe4b98611c26a6c8f7779d2a84147ca6c39c323e0c24105979c31550"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "size": 35340,
+      "sha256": "e4a37b736d6f0334e80f21f43ad2b75b6a083a32d9f5bb8872cfd61236d8e22e"
+    }
+  ],
+  "assetUrls": {
+    "504994f2347a270d536544176a1499b672e32f3036c0925db0eba667f9c2e2c7": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-504994f2347a270d536544176a1499b672e32f3036c0925db0eba667f9c2e2c7",
+    "22e104a400b95cfa9f669e7ec80f4e7bb4647eb535b4a3974a41b40c39cf7c7f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-22e104a400b95cfa9f669e7ec80f4e7bb4647eb535b4a3974a41b40c39cf7c7f",
+    "248a568317bd54a0e420218ffa3cbd742911d78b71de48264f2c69886a0d6869": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-248a568317bd54a0e420218ffa3cbd742911d78b71de48264f2c69886a0d6869",
+    "9f0c4c20e2b20b56ff9454efa6fa61d5aeb32b57d0be87c7cf4a34194f58120f": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-9f0c4c20e2b20b56ff9454efa6fa61d5aeb32b57d0be87c7cf4a34194f58120f",
+    "36719ad589955e0167389274397a6472cd64459e68fb0d56314db1cb136f8014": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-36719ad589955e0167389274397a6472cd64459e68fb0d56314db1cb136f8014",
+    "e2c1a90723a1d9ddf843b033309a388a7a5ae051cd235174f31230f40e1f8681": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-e2c1a90723a1d9ddf843b033309a388a7a5ae051cd235174f31230f40e1f8681",
+    "610be4c93193b5719014f56541e7c7c26b7eee6cde8d299222325b84bb0092fd": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-610be4c93193b5719014f56541e7c7c26b7eee6cde8d299222325b84bb0092fd",
+    "8751153db39ddf645bff0ad19da237403926abbe795759464b1df892c8a461db": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-8751153db39ddf645bff0ad19da237403926abbe795759464b1df892c8a461db",
+    "edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941",
+    "fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1",
+    "d0ce78f1771cf3ae0b13f01c262c1c6fd3d673d673678d3ca7c0569a75963d27": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-d0ce78f1771cf3ae0b13f01c262c1c6fd3d673d673678d3ca7c0569a75963d27",
+    "7e90e089d2df40b1a83b11434d6df8f9d963f1d1d684f1c22645660ba3a55772": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-7e90e089d2df40b1a83b11434d6df8f9d963f1d1d684f1c22645660ba3a55772",
+    "ce8a6e576be77a04e5ac6e58a87fc87ad272042e4cde4e737a21eb4b7d471eae": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-ce8a6e576be77a04e5ac6e58a87fc87ad272042e4cde4e737a21eb4b7d471eae",
+    "b32ff10fe40c8d6384fa8cb4337db7ba95917c0547596986148dfe5fd306ca28": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-b32ff10fe40c8d6384fa8cb4337db7ba95917c0547596986148dfe5fd306ca28",
+    "2650209345c56777783a5cff7ebfd5450d73c643f45d4ddadfb5e46a5293feac": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-2650209345c56777783a5cff7ebfd5450d73c643f45d4ddadfb5e46a5293feac",
+    "e51e77794bf1dff3007a804de26fec2813413ea4ce14bf894cf52fa1b8863d0e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-e51e77794bf1dff3007a804de26fec2813413ea4ce14bf894cf52fa1b8863d0e",
+    "d4754ffed56a51a909fe8f751fe43872d4f10dee452ef20ca2b1ac89f6aabbb3": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-d4754ffed56a51a909fe8f751fe43872d4f10dee452ef20ca2b1ac89f6aabbb3",
+    "cf73a8e2e8c23f2c4f32c24dd1fe989b34e0ea98d86be894f176afc9793d64a1": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-cf73a8e2e8c23f2c4f32c24dd1fe989b34e0ea98d86be894f176afc9793d64a1",
+    "c01e005151cc07bd401914716549b8aece73dac2d39d82b56421447b2fdfefff": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-c01e005151cc07bd401914716549b8aece73dac2d39d82b56421447b2fdfefff",
+    "0b5a6f3855776356d7888596026a2a87f9c488e454ee3900126259586ede1180": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-0b5a6f3855776356d7888596026a2a87f9c488e454ee3900126259586ede1180",
+    "639e5f18dac1586b8c943ba8e5b6b277bc98d6414fd6c1267382645d87722f3b": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-639e5f18dac1586b8c943ba8e5b6b277bc98d6414fd6c1267382645d87722f3b",
+    "0749cd456b538eaaf1ec88d0d4523c35247090feadbe13bf082de9f2fdc1883e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-0749cd456b538eaaf1ec88d0d4523c35247090feadbe13bf082de9f2fdc1883e",
+    "eeb7c7a31c65f2cb7d11a807eaf74bc55282c479edc9719fd844d9f4a44f1934": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-eeb7c7a31c65f2cb7d11a807eaf74bc55282c479edc9719fd844d9f4a44f1934",
+    "8c9c759c20e3859b74a0e3fa06fb2ebf38ed9ca85425410f041552722794a078": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-8c9c759c20e3859b74a0e3fa06fb2ebf38ed9ca85425410f041552722794a078",
+    "2672ae7a2e95c165c07d8ef6cc4540ba23711addb1d0b33ef9efba834be11f66": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-2672ae7a2e95c165c07d8ef6cc4540ba23711addb1d0b33ef9efba834be11f66",
+    "7652e87121fa20a1e1c118e9a2d3480f94db4fdb0694000b04ac5d14fb0d05c6": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-7652e87121fa20a1e1c118e9a2d3480f94db4fdb0694000b04ac5d14fb0d05c6",
+    "35863379302909cc4c6cc73c388a1d23bc7f5fa668e439dac2264327a4fc41d6": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-35863379302909cc4c6cc73c388a1d23bc7f5fa668e439dac2264327a4fc41d6",
+    "65fc3984517eed2b0758b4d6c6319e2da9dcf7dac1192b793ad04713ceca8fa5": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-65fc3984517eed2b0758b4d6c6319e2da9dcf7dac1192b793ad04713ceca8fa5",
+    "186e557b18750b2e9fedbc431290ef7ff3926332500fd34dd9c09bb70163ee7d": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-186e557b18750b2e9fedbc431290ef7ff3926332500fd34dd9c09bb70163ee7d",
+    "ecd6ef4959da12ab2e665613ca419c546e3dd7ffe152746d9db3252db09f5e44": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-ecd6ef4959da12ab2e665613ca419c546e3dd7ffe152746d9db3252db09f5e44",
+    "1ad869635fba629d9a1a7b317a1132f4518d249a825cb10d60ae131a019f31da": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-1ad869635fba629d9a1a7b317a1132f4518d249a825cb10d60ae131a019f31da",
+    "3ff72cc77f5a963a122f25fb87104ed190560a16287a1f9aa306d22356a67ece": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-3ff72cc77f5a963a122f25fb87104ed190560a16287a1f9aa306d22356a67ece",
+    "7442455bfe4b98611c26a6c8f7779d2a84147ca6c39c323e0c24105979c31550": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-7442455bfe4b98611c26a6c8f7779d2a84147ca6c39c323e0c24105979c31550",
+    "e4a37b736d6f0334e80f21f43ad2b75b6a083a32d9f5bb8872cfd61236d8e22e": "https://github.com/JooYoung112233/game-workshop/releases/download/blobs-libu/e-e4a37b736d6f0334e80f21f43ad2b75b6a083a32d9f5bb8872cfd61236d8e22e"
+  },
+  "assetPartSize": 1073741824,
+  "encrypted": true
+}
