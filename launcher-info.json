@@ -1,8 +1,8 @@
 {
-    "version":  "0.4.3",
-    "publishedAt":  "2026-12-30T16:32:03.8268515+00:00",
-    "size":  61943732,
-    "sha256":  "901041a8abf0fcdb5504cbb1c4cb611fcd2e99f51b1f2101ed6b7972e34e39ff",
-    "notes":  "새로고침하면 게시된 게임 목록과 설치 정보를 같은 원본에서 확인합니다. 원본에 접속하지 못하면 보조 목록 사용을 알리고, 설치된 게임보다 오래된 버전으로 덮어쓰지 않습니다.",
-    "downloadUrl":  "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.4.3/GameWorkshop.exe"
+  "version": "0.4.3",
+  "publishedAt": "2026-12-31T01:32:03.8268515+09:00",
+  "size": 61943732,
+  "sha256": "901041a8abf0fcdb5504cbb1c4cb611fcd2e99f51b1f2101ed6b7972e34e39ff",
+  "notes": "새로고침하면 게시된 게임 목록과 설치 정보를 같은 원본에서 확인합니다. 원본에 접속하지 못하면 보조 목록 사용을 알리고, 설치된 게임보다 오래된 버전으로 덮어쓰지 않습니다.",
+  "downloadUrl": "https://github.com/JooYoung112233/game-workshop/releases/download/launcher-v0.4.3/GameWorkshop.exe"
 }
